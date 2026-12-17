@@ -1,0 +1,29 @@
+# Standalone stack. No published ports: n8n reaches it over an existing Docker network
+# as http://recon-engine:8000. Set N8N_DOCKER_NETWORK in .env to that network's name.
+services:
+  recon-engine:
+    build: .
+    image: recon-engine:latest
+    container_name: recon-engine
+    restart: unless-stopped
+    env_file: .env
+    mem_limit: ${RECON_MEM_LIMIT:-1g}
+    cpus: ${RECON_CPUS:-1.0}
+    pids_limit: 128
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - recon_data:/data
+    networks:
+      - n8n_net
+
+volumes:
+  recon_data:
+
+networks:
+  n8n_net:
+    external: true
+    name: ${N8N_DOCKER_NETWORK:?set N8N_DOCKER_NETWORK in .env}

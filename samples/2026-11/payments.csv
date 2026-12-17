@@ -1,0 +1,366 @@
+id,Type,Source,Amount,Fee,Net,Currency,Created (UTC),Customer Name,Automatic Payout ID,Automatic Payout Effective At
+ch_DjFNW5IZhU8Aqo,charge,ch_DjFNW5IZhU8Aqo,114.38,3.62,110.76,usd,2026-11-01 17:30:18,Katie Jensen,po_ay2AD1UVnvWrk5,2026-11-03
+ch_indSIi1qzjq0uk,charge,ch_indSIi1qzjq0uk,52.60,1.83,50.77,usd,2026-11-01 17:46:12,Susan Bush,po_ay2AD1UVnvWrk5,2026-11-03
+ch_woSk66dIb4pFTV,charge,ch_woSk66dIb4pFTV,118.83,3.75,115.08,usd,2026-11-01 19:54:20,Michael Dunn,po_ay2AD1UVnvWrk5,2026-11-03
+ch_zSdYu01Ea4D2ql,charge,ch_zSdYu01Ea4D2ql,22.71,0.96,21.75,usd,2026-11-02 00:20:08,Susan Bush,po_ay2AD1UVnvWrk5,2026-11-03
+ch_PsKUguphDkoiQa,charge,ch_PsKUguphDkoiQa,180.42,5.53,174.89,usd,1793582963,Ashley Grves,po_ay2AD1UVnvWrk5,2026-11-03
+ch_jZeMxUW75xbe8t,charge,ch_jZeMxUW75xbe8t,207.71,6.32,201.39,usd,2026-11-02 02:05:46,Shelia Dunn,po_ay2AD1UVnvWrk5,2026-11-03
+ch_GokLZ3TVkiPMlt,charge,ch_GokLZ3TVkiPMlt,119.95,3.78,116.17,usd,2026-11-02 02:33:02,Philip Ross,po_ay2AD1UVnvWrk5,2026-11-03
+ch_J1w58ewpZ4W1J3,charge,ch_J1w58ewpZ4W1J3,111.01,3.52,107.49,usd,2026-11-02 03:30:33,  LORI HICKS ,po_ay2AD1UVnvWrk5,2026-11-03
+ch_Z8iNBFFBW6rwcz,charge,ch_Z8iNBFFBW6rwcz,57.07,1.96,55.11,usd,2026-11-02 04:11:14,Troy Dvaenport,po_ay2AD1UVnvWrk5,2026-11-03
+ch_1C64dLyh7pIN7P,charge,ch_1C64dLyh7pIN7P,241.31,7.30,234.01,usd,2026-11-02 04:32:20,Dawn Jones,po_ay2AD1UVnvWrk5,2026-11-03
+ch_iszrpfH0LJOmSC,charge,ch_iszrpfH0LJOmSC,38.27,1.41,36.86,usd,1793626882,Shelly Griffth,po_fw5fiP4uPl9IZg,2026-11-04
+ch_YGTUVDWR4h1aVK,charge,ch_YGTUVDWR4h1aVK,245.03,7.41,237.62,usd,2026-11-02 14:34:32,Jammes Davis,po_fw5fiP4uPl9IZg,2026-11-04
+ch_jJUkZ6yA0Gy6Wu,charge,ch_jJUkZ6yA0Gy6Wu,83.45,2.72,80.73,usd,2026-11-02 14:59:00,Jordan Barnes,po_fw5fiP4uPl9IZg,2026-11-04
+ch_0I9tyIujQv1Pag,charge,ch_0I9tyIujQv1Pag,116.24,3.67,112.57,usd,1793641979,Dawn Jones,po_fw5fiP4uPl9IZg,2026-11-04
+ch_j0rMg0QrvvGKOa,charge,ch_j0rMg0QrvvGKOa,66.83,2.24,64.59,usd,2026-11-02 18:17:08,Jordan Barnes,po_fw5fiP4uPl9IZg,2026-11-04
+ch_cghaochvkd753f,charge,ch_cghaochvkd753f,83.08,2.71,80.37,usd,2026-11-02 18:28:33,Ashley Graves,po_fw5fiP4uPl9IZg,2026-11-04
+ch_YbulH8y5k7uuq2,charge,ch_YbulH8y5k7uuq2,127.81,4.01,123.80,usd,2026-11-02 20:05:28,Michelle Horton,po_fw5fiP4uPl9IZg,2026-11-04
+ch_NCoBvflqCKVgh2,charge,ch_NCoBvflqCKVgh2,82.27,2.69,79.58,usd,2026-11-02 20:56:32,Stephanie Vaughn,po_fw5fiP4uPl9IZg,2026-11-04
+ch_z41R8I0FgCSuX0,charge,ch_z41R8I0FgCSuX0,42.86,1.54,41.32,usd,2026-11-02 22:12:00,Harper Lindqvist,po_fw5fiP4uPl9IZg,2026-11-04
+ch_EFGHb7nlgpYbfR,charge,ch_EFGHb7nlgpYbfR,256.39,7.74,248.65,usd,2026-11-02 22:32:43,Sarah Murphy,po_fw5fiP4uPl9IZg,2026-11-04
+ch_je2BdyBTgn7Tju,charge,ch_je2BdyBTgn7Tju,168.45,5.19,163.26,usd,2026-11-02 23:35:55,Gary Ingram,po_fw5fiP4uPl9IZg,2026-11-04
+ch_Fbi8W6NY22cNqQ,charge,ch_Fbi8W6NY22cNqQ,85.53,2.78,82.75,usd,2026-11-03 04:44:45,Brenda Smith,po_fw5fiP4uPl9IZg,2026-11-04
+ch_FO5jlAyV3KQUfw,charge,ch_FO5jlAyV3KQUfw,151.35,4.69,146.66,usd,2026-11-03 14:01:29,Theresa L. Williams,po_OaLXBI3lWGzfUj,2026-11-05
+ch_NczWtQas0KPmEI,charge,ch_NczWtQas0KPmEI,176.88,5.43,171.45,usd,2026-11-03 16:44:14,Susaan Hernandez,po_OaLXBI3lWGzfUj,2026-11-05
+ch_JE5VH9GGQywKv6,charge,ch_JE5VH9GGQywKv6,258.67,7.80,250.87,usd,2026-11-03 18:19:20,  LORI HICKS ,po_OaLXBI3lWGzfUj,2026-11-05
+ch_Fg3QY93AjrFFll,charge,ch_Fg3QY93AjrFFll,248.05,7.49,240.56,usd,2026-11-03 19:33:18,Zachary Morgan,po_OaLXBI3lWGzfUj,2026-11-05
+ch_lSF9aJmtFGi1w5,charge,ch_lSF9aJmtFGi1w5,58.39,1.99,56.40,usd,2026-11-03 19:45:00,Evelyn Marsh,po_OaLXBI3lWGzfUj,2026-11-05
+ch_ySb1fkxa2ywu2u,charge,ch_ySb1fkxa2ywu2u,38.45,1.42,37.03,usd,2026-11-03 21:28:43,Johnathan Carter,po_OaLXBI3lWGzfUj,2026-11-05
+ch_BlsiJKf5u0Z7mA,charge,ch_BlsiJKf5u0Z7mA,88.17,2.86,85.31,usd,2026-11-03 22:35:25,Kevin Hall,po_OaLXBI3lWGzfUj,2026-11-05
+ch_pc50t3YsL7E6py,charge,ch_pc50t3YsL7E6py,21.45,0.92,20.53,usd,2026-11-04 00:04:00,Jason Perkins,po_OaLXBI3lWGzfUj,2026-11-05
+ch_FimLjGFbe6ECAX,charge,ch_FimLjGFbe6ECAX,255.75,7.72,248.03,usd,2026-11-04 01:32:55,Lori Reynolds,po_OaLXBI3lWGzfUj,2026-11-05
+ch_J6gVO32KR8QctW,charge,ch_J6gVO32KR8QctW,52.82,1.83,50.99,usd,1793797550,Brenda Smith,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_ROeUbyiw7G3QgS,charge,ch_ROeUbyiw7G3QgS,38.59,1.42,37.17,usd,2026-11-04 13:54:05,Ricardo Griffin,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_MnGv6BvFQ0MFPm,charge,ch_MnGv6BvFQ0MFPm,91.63,2.96,88.67,usd,1793802347,Ryan X. Wiggins,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_QQn9twWwHnWITK,charge,ch_QQn9twWwHnWITK,91.63,2.96,88.67,usd,2026-11-04 14:33:47,Ryan X. Wiggins,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_zmQaEc3sgt7kBJ,charge,ch_zmQaEc3sgt7kBJ,195.59,5.97,189.62,usd,2026-11-04 17:03:15,Matthew Y. Collier,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_9UfS8IgEAlHa5N,charge,ch_9UfS8IgEAlHa5N,155.57,4.81,150.76,usd,2026-11-04 17:59:12,Theresa Willams,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_M16kwXQ3bRC9y4,charge,ch_M16kwXQ3bRC9y4,38.30,1.41,36.89,usd,2026-11-04 18:02:19,Troy Reyes,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_hVcRXqH8NHpdwz,charge,ch_hVcRXqH8NHpdwz,177.13,5.44,171.69,usd,2026-11-04 20:07:05,Jessica Hayes,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_ScckmsxctNl0JS,charge,ch_ScckmsxctNl0JS,78.06,2.56,75.50,usd,2026-11-04 21:32:55,Monnica Lambert,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_jvSx7m6FoCiRq3,charge,ch_jvSx7m6FoCiRq3,56.12,1.93,54.19,usd,2026-11-04 22:03:30,Daniel Martin,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_tPgIwFsetohSrz,charge,ch_tPgIwFsetohSrz,70.72,2.35,68.37,usd,2026-11-04 23:16:32,Amy Brown,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_DRaQiNRiRKoNhA,charge,ch_DRaQiNRiRKoNhA,54.17,1.87,52.30,usd,2026-11-05 01:48:47,Tammy V. Martinez,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_IyCvBrbXoimHWI,charge,ch_IyCvBrbXoimHWI,162.90,5.02,157.88,usd,2026-11-05 01:56:57,  TERESA PAYNE ,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_iorcM16dlMbnyV,charge,ch_iorcM16dlMbnyV,115.94,3.66,112.28,usd,2026-11-05 02:12:53,Benjamin Hamilton,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_zFhUQf0TVbSiaS,charge,ch_zFhUQf0TVbSiaS,250.75,7.57,243.18,usd,2026-11-05 03:01:33,Rebecca Davies,po_Gc8VF3bGeYqeRj,2026-11-06
+ch_sv2blQBfOxKzGJ,charge,ch_sv2blQBfOxKzGJ,198.47,6.06,192.41,usd,2026-11-05 15:43:22,Claire Hunt,po_DXaTSN4IXheRdm,2026-11-07
+ch_GAHMjyLfYSuOJA,charge,ch_GAHMjyLfYSuOJA,235.28,7.12,228.16,usd,1793893767,Rachel Delon,po_DXaTSN4IXheRdm,2026-11-07
+ch_FiedS3da7kSxaX,charge,ch_FiedS3da7kSxaX,128.58,4.03,124.55,usd,2026-11-05 20:33:05,Matthew Baker,po_DXaTSN4IXheRdm,2026-11-07
+ch_jsKeQkB8fcBlSa,charge,ch_jsKeQkB8fcBlSa,169.55,5.22,164.33,usd,1793936132,Lori Hicks,po_DXaTSN4IXheRdm,2026-11-07
+re_yZn7gIBkzW18n6,refund,ch_zeKnRkQMS6sQy3,-48.18,0.00,-48.18,usd,2026-11-06 16:00:00,Mackenzie Mejia,po_qRntFiBgWFeEeo,2026-11-08
+ch_VqBb9EEbZeMNL0,charge,ch_VqBb9EEbZeMNL0,88.39,2.86,85.53,usd,1793983567,Nancy Yates,po_qRntFiBgWFeEeo,2026-11-08
+ch_vVQZhxT6ScLgIX,charge,ch_vVQZhxT6ScLgIX,168.32,5.18,163.14,usd,2026-11-06 17:22:03,Shelia Dunn,po_qRntFiBgWFeEeo,2026-11-08
+ch_V5KiSpJO7el5Ks,charge,ch_V5KiSpJO7el5Ks,52.30,1.82,50.48,usd,2026-11-06 19:05:37,Dylan King,po_qRntFiBgWFeEeo,2026-11-08
+ch_wy1HNBC7rGDijF,charge,ch_wy1HNBC7rGDijF,197.72,6.03,191.69,usd,1793995320,"=HYPERLINK(""http://example.invalid"",""click"")",po_qRntFiBgWFeEeo,2026-11-08
+ch_WA1eE3rpbkqRny,charge,ch_WA1eE3rpbkqRny,232.62,7.05,225.57,usd,2026-11-06 21:23:55,Jenny Jackson,po_qRntFiBgWFeEeo,2026-11-08
+ch_zccR7Chi4f9mhT,charge,ch_zccR7Chi4f9mhT,36.75,1.37,35.38,usd,2026-11-06 22:49:21,Matthew Williams,po_qRntFiBgWFeEeo,2026-11-08
+ch_mT7LeY2vilH2N5,charge,ch_mT7LeY2vilH2N5,113.37,3.59,109.78,usd,2026-11-07 00:14:58,Moonique Johnson,po_qRntFiBgWFeEeo,2026-11-08
+ch_Izduu9Dwpovia2,charge,ch_Izduu9Dwpovia2,239.81,7.25,232.56,usd,2026-11-07 03:19:15,James Harris,po_qRntFiBgWFeEeo,2026-11-08
+ch_1ISUh9SgZyk7IW,charge,ch_1ISUh9SgZyk7IW,36.57,1.36,35.21,usd,2026-11-07 03:33:22,Troy Reyes,po_qRntFiBgWFeEeo,2026-11-08
+ch_bELXk1XfLW9y62,charge,ch_bELXk1XfLW9y62,116.11,3.67,112.44,usd,2026-11-07 13:32:12,Brandy Strong,po_PjnhSubew6wwrv,2026-11-09
+ch_Pvox4xO1bbRovu,charge,ch_Pvox4xO1bbRovu,219.99,6.68,213.31,usd,1794061036,Jesse Hurst,po_PjnhSubew6wwrv,2026-11-09
+ch_HZXNPluu1Ws9dd,charge,ch_HZXNPluu1Ws9dd,98.82,3.17,95.65,usd,2026-11-07 15:37:00,Tobias Quill,po_PjnhSubew6wwrv,2026-11-09
+ch_op2LNTixd9wJKi,charge,ch_op2LNTixd9wJKi,22.24,0.94,21.30,usd,2026-11-07 16:19:05,Benjamin Maxwell,po_PjnhSubew6wwrv,2026-11-09
+ch_lBZKhbgXlIrQxi,charge,ch_lBZKhbgXlIrQxi,135.56,4.23,131.33,usd,2026-11-07 17:00:30,  ASHLEY CLAY ,po_PjnhSubew6wwrv,2026-11-09
+ch_9dMSufjiVfYAHK,charge,ch_9dMSufjiVfYAHK,94.49,3.04,91.45,usd,2026-11-07 17:26:27,Jimmy Wright,po_PjnhSubew6wwrv,2026-11-09
+ch_kbWp8ENvXCu4gT,charge,ch_kbWp8ENvXCu4gT,113.08,3.58,109.50,usd,2026-11-07 22:18:16,Claire Hunt,po_PjnhSubew6wwrv,2026-11-09
+ch_8XD5V7isfa2ptL,charge,ch_8XD5V7isfa2ptL,78.34,2.57,75.77,usd,1794091315,Emily G. Schwartz,po_PjnhSubew6wwrv,2026-11-09
+ch_JoMYDbOOIRIwGq,charge,ch_JoMYDbOOIRIwGq,221.06,6.71,214.35,usd,2026-11-07 23:01:33,Philip Ross,po_PjnhSubew6wwrv,2026-11-09
+ch_fmAJgXXoXie7vw,charge,ch_fmAJgXXoXie7vw,252.28,7.62,244.66,usd,1794092692,Paul Walker,po_PjnhSubew6wwrv,2026-11-09
+ch_jMy86MhHmWqLT3,charge,ch_jMy86MhHmWqLT3,236.18,7.15,229.03,usd,2026-11-08 10:59:12,  EDWIN BURNS ,po_956K7qnYZjYqfa,2026-11-10
+ch_c3eg78GanHNH9G,charge,ch_c3eg78GanHNH9G,243.90,7.37,236.53,usd,2026-11-08 19:47:02,Caleb Galloway,po_956K7qnYZjYqfa,2026-11-10
+ch_aU0FK9oNUxSyGL,charge,ch_aU0FK9oNUxSyGL,90.80,2.93,87.87,usd,1794173228,James Davis,po_956K7qnYZjYqfa,2026-11-10
+ch_ruz9UqAHxjV2X3,charge,ch_ruz9UqAHxjV2X3,59.32,2.02,57.30,usd,2026-11-08 22:31:06,Nicole R. Cain,po_956K7qnYZjYqfa,2026-11-10
+ch_nLq4DSGDni5GGG,charge,ch_nLq4DSGDni5GGG,36.19,1.35,34.84,usd,2026-11-09 01:08:38,Alexanddra Smith,po_956K7qnYZjYqfa,2026-11-10
+ch_vn72TqkqecFzIw,charge,ch_vn72TqkqecFzIw,173.97,5.35,168.62,usd,2026-11-09 02:30:28,Michael Dunn,po_956K7qnYZjYqfa,2026-11-10
+ch_0TcVBAi6QXj4is,charge,ch_0TcVBAi6QXj4is,205.11,6.25,198.86,usd,2026-11-09 02:33:19,Chad Yang,po_956K7qnYZjYqfa,2026-11-10
+ch_Qfv4S28coXQcFo,charge,ch_Qfv4S28coXQcFo,239.05,7.23,231.82,usd,2026-11-09 02:57:07,Austin Brwon,po_956K7qnYZjYqfa,2026-11-10
+ch_jPl61O4tw1AzRx,charge,ch_jPl61O4tw1AzRx,225.86,6.85,219.01,usd,2026-11-09 04:37:00,Michelle Robinson,po_956K7qnYZjYqfa,2026-11-10
+ch_u0jX8ycxNnHfCT,charge,ch_u0jX8ycxNnHfCT,245.84,7.43,238.41,usd,1794245717,Summer Finley,po_FIV9j4REkCMUa7,2026-11-11
+ch_XpIaqKtH4pqBGE,charge,ch_XpIaqKtH4pqBGE,95.27,3.06,92.21,usd,2026-11-09 18:22:07,Dylan King,po_FIV9j4REkCMUa7,2026-11-11
+ch_l8lHGfxPsy2Qtp,charge,ch_l8lHGfxPsy2Qtp,111.06,3.52,107.54,usd,1794251230,Yolanda Lawrence,po_FIV9j4REkCMUa7,2026-11-11
+re_sCISOAfgjllPv4,refund,ch_kbWp8ENvXCu4gT,-41.50,0.00,-41.50,usd,2026-11-09 22:18:16,Claire Hunt,po_FIV9j4REkCMUa7,2026-11-11
+ch_9keyiUaomH5suy,charge,ch_9keyiUaomH5suy,85.16,2.77,82.39,usd,2026-11-09 23:49:04,Kevin Murray,po_FIV9j4REkCMUa7,2026-11-11
+ch_gfUIdQSDdQzK9Y,charge,ch_gfUIdQSDdQzK9Y,146.07,4.54,141.53,usd,2026-11-10 00:09:43,Rachel Dleon,po_FIV9j4REkCMUa7,2026-11-11
+ch_XMxcBwSszOYvxJ,charge,ch_XMxcBwSszOYvxJ,232.71,7.05,225.66,usd,1794269824,Jesus Washington,po_FIV9j4REkCMUa7,2026-11-11
+ch_9RT9ZPfMcSzIQB,charge,ch_9RT9ZPfMcSzIQB,79.89,2.62,77.27,usd,2026-11-10 00:21:18,John Smith,po_FIV9j4REkCMUa7,2026-11-11
+ch_0Jdm1eByz6NXgI,charge,ch_0Jdm1eByz6NXgI,109.20,3.47,105.73,usd,2026-11-10 02:26:26,James Harris,po_FIV9j4REkCMUa7,2026-11-11
+ch_cvOnOGeEbW34mr,charge,ch_cvOnOGeEbW34mr,18.33,0.83,17.50,usd,2026-11-10 03:06:32,Shannon Adams,po_FIV9j4REkCMUa7,2026-11-11
+ch_GCfy9RBDXVjQwG,charge,ch_GCfy9RBDXVjQwG,77.07,2.54,74.53,usd,2026-11-10 03:27:56,Erin Patterson,po_FIV9j4REkCMUa7,2026-11-11
+ch_pmdHxCEKwXm5Id,charge,ch_pmdHxCEKwXm5Id,48.79,1.71,47.08,usd,1794281289,Stephanie Diaz,po_FIV9j4REkCMUa7,2026-11-11
+ch_nZRBA15ijBV2XR,charge,ch_nZRBA15ijBV2XR,72.16,2.39,69.77,usd,1794281309,Summer Finly,po_FIV9j4REkCMUa7,2026-11-11
+ch_l5IXEPPsnZj4mg,charge,ch_l5IXEPPsnZj4mg,243.12,7.35,235.77,usd,2026-11-10 04:01:27,Jasmine Fiels,po_FIV9j4REkCMUa7,2026-11-11
+ch_JuqXsSXKC5B2dA,charge,ch_JuqXsSXKC5B2dA,252.32,7.62,244.70,usd,2026-11-10 07:45:48,Benjamin Maxwell,po_qU8TZR7DVFIBkE,2026-11-12
+ch_d1dwzO8KXEVEqR,charge,ch_d1dwzO8KXEVEqR,31.38,1.21,30.17,usd,1794317323,Larry Torres,po_qU8TZR7DVFIBkE,2026-11-12
+ch_TQjvimnu89XDEW,charge,ch_TQjvimnu89XDEW,150.37,4.66,145.71,usd,2026-11-10 20:31:27,Tyler Lpoez,po_qU8TZR7DVFIBkE,2026-11-12
+ch_fiq30o5cL7v6Od,charge,ch_fiq30o5cL7v6Od,174.21,5.35,168.86,usd,2026-11-10 20:37:38,Gregory Mccormick,po_qU8TZR7DVFIBkE,2026-11-12
+ch_nUfk09AMgJhPnp,charge,ch_nUfk09AMgJhPnp,20.53,0.90,19.63,usd,1794343902,Daniel Baker,po_qU8TZR7DVFIBkE,2026-11-12
+ch_uwgZYSCUhkyccJ,charge,ch_uwgZYSCUhkyccJ,145.84,4.53,141.31,usd,2026-11-10 22:09:24,Leslie Larsen,po_qU8TZR7DVFIBkE,2026-11-12
+ch_dpL8cMQYvYC5a6,charge,ch_dpL8cMQYvYC5a6,173.99,5.35,168.64,usd,2026-11-10 22:30:58,Jerry Johnson,po_qU8TZR7DVFIBkE,2026-11-12
+ch_kHFwmzmho2F3a6,charge,ch_kHFwmzmho2F3a6,111.92,3.55,108.37,usd,2026-11-10 22:34:13,Erin H. Patterson,po_qU8TZR7DVFIBkE,2026-11-12
+ch_rFgweF7Vwr5d01,charge,ch_rFgweF7Vwr5d01,111.92,3.55,108.37,usd,2026-11-10 22:36:13,Erin H. Patterson,po_qU8TZR7DVFIBkE,2026-11-12
+ch_eTTwPfaNZsqgoj,charge,ch_eTTwPfaNZsqgoj,42.07,1.52,40.55,usd,2026-11-11 02:45:42,Sarrah Murphy,po_qU8TZR7DVFIBkE,2026-11-12
+ch_XP4AssL62DzsjH,charge,ch_XP4AssL62DzsjH,105.68,3.36,102.32,usd,2026-11-11 14:44:34,John Hill,po_iqgybXpbHmy647,2026-11-13
+ch_tt2XL18ya0gpJO,charge,ch_tt2XL18ya0gpJO,93.44,3.01,90.43,usd,2026-11-11 15:13:52,Monicca Lambert,po_iqgybXpbHmy647,2026-11-13
+re_Zbi82MMBAjHrh1,refund,ch_V5KiSpJO7el5Ks,-24.98,0.00,-24.98,usd,2026-11-11 19:05:37,Dylan King,po_iqgybXpbHmy647,2026-11-13
+ch_iUpzFuqssRQ6Yd,charge,ch_iUpzFuqssRQ6Yd,82.14,2.68,79.46,usd,2026-11-11 19:16:05,Marry Wilson,po_iqgybXpbHmy647,2026-11-13
+ch_cyUNrVsHA8OXPx,charge,ch_cyUNrVsHA8OXPx,247.60,7.48,240.12,usd,2026-11-11 20:33:22,Johnatthan Carter,po_iqgybXpbHmy647,2026-11-13
+ch_oKI2J53dPyMVvx,charge,ch_oKI2J53dPyMVvx,72.88,2.41,70.47,usd,2026-11-11 20:43:01,Eric Griffin,po_iqgybXpbHmy647,2026-11-13
+ch_8dZQIBU3TUcui7,charge,ch_8dZQIBU3TUcui7,165.64,5.10,160.54,usd,2026-11-11 22:08:04,Tammy Martinez,po_iqgybXpbHmy647,2026-11-13
+ch_MsfqRBOYhQcZlq,charge,ch_MsfqRBOYhQcZlq,196.87,6.01,190.86,usd,2026-11-12 01:12:12,William Schwartz,po_iqgybXpbHmy647,2026-11-13
+ch_ZXKAZW1s7G6h8W,charge,ch_ZXKAZW1s7G6h8W,37.62,1.39,36.23,usd,2026-11-12 04:57:23,John Hill,po_iqgybXpbHmy647,2026-11-13
+ch_Qq3DM5yQwtXDg5,charge,ch_Qq3DM5yQwtXDg5,235.36,7.13,228.23,usd,2026-11-12 14:12:16,Brandy Strong,po_ukG8MGH7EjvreN,2026-11-14
+ch_uZEcH3mYdtGQ4K,charge,ch_uZEcH3mYdtGQ4K,118.52,3.74,114.78,usd,2026-11-12 14:14:33,Debbie Torres,po_ukG8MGH7EjvreN,2026-11-14
+ch_mUZsWbTMavzZNU,charge,ch_mUZsWbTMavzZNU,80.20,2.63,77.57,usd,2026-11-12 14:30:36,Ashley Clay,po_ukG8MGH7EjvreN,2026-11-14
+ch_M2ENmp4xgKhmCK,charge,ch_M2ENmp4xgKhmCK,43.96,1.57,42.39,usd,2026-11-12 15:03:50,Thomas Cooper,po_ukG8MGH7EjvreN,2026-11-14
+ch_mRTP8LfGQfo28f,charge,ch_mRTP8LfGQfo28f,200.20,6.11,194.09,usd,2026-11-12 15:33:25,Jasmiine Fields,po_ukG8MGH7EjvreN,2026-11-14
+ch_kN9sckw3XCggjW,charge,ch_kN9sckw3XCggjW,105.84,3.37,102.47,usd,2026-11-12 15:58:48,Philip Ross,po_ukG8MGH7EjvreN,2026-11-14
+ch_5eaJoAnTWQ0in0,charge,ch_5eaJoAnTWQ0in0,37.54,1.39,36.15,usd,2026-11-12 16:00:24,Jenny Jackson,po_ukG8MGH7EjvreN,2026-11-14
+ch_1dPZobBhCSfhDk,charge,ch_1dPZobBhCSfhDk,42.76,1.54,41.22,usd,2026-11-12 16:42:01,Aaron Christensen,po_ukG8MGH7EjvreN,2026-11-14
+ch_UppbQmq7NKOLRs,charge,ch_UppbQmq7NKOLRs,89.10,2.88,86.22,usd,2026-11-12 16:50:51,  AARON HERNANDEZ ,po_ukG8MGH7EjvreN,2026-11-14
+ch_lig8xOJnea0i7w,charge,ch_lig8xOJnea0i7w,78.90,2.59,76.31,usd,2026-11-12 19:21:30,Alexandra Fleming,po_ukG8MGH7EjvreN,2026-11-14
+ch_CumyWgmvuM0efW,charge,ch_CumyWgmvuM0efW,55.10,1.90,53.20,usd,1794514370,Tyler Lopez,po_ukG8MGH7EjvreN,2026-11-14
+ch_jL8VaehQLGCzLO,charge,ch_jL8VaehQLGCzLO,134.57,4.20,130.37,usd,2026-11-12 20:26:41,Scott White,po_ukG8MGH7EjvreN,2026-11-14
+ch_TwkP24kV5bO2V0,charge,ch_TwkP24kV5bO2V0,175.21,5.38,169.83,usd,2026-11-12 20:34:07,Lori Green,po_ukG8MGH7EjvreN,2026-11-14
+ch_eeISOF25B3pyRk,charge,ch_eeISOF25B3pyRk,66.20,2.22,63.98,usd,2026-11-12 21:23:26,Shelly Griffith,po_ukG8MGH7EjvreN,2026-11-14
+ch_fB8O5VZ9Urpzbo,charge,ch_fB8O5VZ9Urpzbo,41.33,1.50,39.83,usd,2026-11-12 21:40:55,Lisa Mercer,po_ukG8MGH7EjvreN,2026-11-14
+ch_wJ3ebGh7nCVBF8,charge,ch_wJ3ebGh7nCVBF8,39.24,1.44,37.80,usd,2026-11-12 22:53:20,Susan Hernandez,po_ukG8MGH7EjvreN,2026-11-14
+ch_N4qjbUg8SlYkFg,charge,ch_N4qjbUg8SlYkFg,164.96,5.08,159.88,usd,2026-11-12 22:54:25,Nathaniel Blanchard,po_ukG8MGH7EjvreN,2026-11-14
+ch_ebdTPi4XdMspiW,charge,ch_ebdTPi4XdMspiW,257.05,7.75,249.30,usd,1794525146,Daniel Castro,po_ukG8MGH7EjvreN,2026-11-14
+ch_aGRsLw822fLZZS,charge,ch_aGRsLw822fLZZS,25.72,1.05,24.67,usd,2026-11-12 23:13:33,James Wagner,po_ukG8MGH7EjvreN,2026-11-14
+ch_XDYhgIFmpb4S68,charge,ch_XDYhgIFmpb4S68,198.64,6.06,192.58,usd,2026-11-12 23:40:04,  NATHANIEL RIVERA ,po_ukG8MGH7EjvreN,2026-11-14
+ch_NWtjUDIPUrw4Gr,charge,ch_NWtjUDIPUrw4Gr,243.45,7.36,236.09,usd,1794527248,Marvin Owen,po_ukG8MGH7EjvreN,2026-11-14
+ch_2ebOfILXHRPMCP,charge,ch_2ebOfILXHRPMCP,105.57,3.36,102.21,usd,2026-11-12 23:57:02,Diana Turner,po_ukG8MGH7EjvreN,2026-11-14
+ch_j3BigTGbY8fWmJ,charge,ch_j3BigTGbY8fWmJ,18.91,0.85,18.06,usd,1794528014,John Smith,po_ukG8MGH7EjvreN,2026-11-14
+ch_AdNSKyFKo19X7u,charge,ch_AdNSKyFKo19X7u,25.33,1.03,24.30,usd,2026-11-13 00:48:02,Benjjamin Maxwell,po_ukG8MGH7EjvreN,2026-11-14
+ch_Wy6UvyXvl2GGP3,charge,ch_Wy6UvyXvl2GGP3,125.07,3.93,121.14,usd,2026-11-13 01:54:04,Elizabeth Gray,po_ukG8MGH7EjvreN,2026-11-14
+ch_iCQRCvlyrmTGBm,charge,ch_iCQRCvlyrmTGBm,27.84,1.11,26.73,usd,2026-11-13 02:16:25,Anthony Sawyer,po_ukG8MGH7EjvreN,2026-11-14
+ch_6z4Q7fnr4aqS9k,charge,ch_6z4Q7fnr4aqS9k,199.01,6.07,192.94,usd,2026-11-13 02:29:47,Tyler Lopez,po_ukG8MGH7EjvreN,2026-11-14
+ch_3UYO2iRRLreLZq,charge,ch_3UYO2iRRLreLZq,109.99,3.49,106.50,usd,2026-11-13 02:56:39,Lisa Mercer,po_ukG8MGH7EjvreN,2026-11-14
+ch_VJS1kO19SD2LhE,charge,ch_VJS1kO19SD2LhE,239.08,7.23,231.85,usd,1794541847,Leslie Larsen,po_ukG8MGH7EjvreN,2026-11-14
+ch_aJUnTOp4maCy67,charge,ch_aJUnTOp4maCy67,62.27,2.11,60.16,usd,1794542989,Craig Cox,po_ukG8MGH7EjvreN,2026-11-14
+ch_cZgnNvuJnXm0YH,charge,ch_cZgnNvuJnXm0YH,64.71,2.18,62.53,usd,2026-11-13 04:13:40,John Sheppard,po_ukG8MGH7EjvreN,2026-11-14
+ch_aVovekc0AudhCn,charge,ch_aVovekc0AudhCn,74.68,2.47,72.21,usd,2026-11-13 04:47:23,Zachary Williamson,po_ukG8MGH7EjvreN,2026-11-14
+ch_w3loL3fncBilUK,charge,ch_w3loL3fncBilUK,70.67,2.35,68.32,usd,2026-11-13 13:07:23,Rita Ramos,po_lG4sBvdrCjsKzh,2026-11-15
+ch_laOFbDTHoELOiX,charge,ch_laOFbDTHoELOiX,142.07,4.42,137.65,usd,2026-11-13 20:00:36,Alison Allen,po_lG4sBvdrCjsKzh,2026-11-15
+ch_ewD6IenUI171g6,charge,ch_ewD6IenUI171g6,27.77,1.11,26.66,usd,2026-11-13 20:53:59,Christopher Cole,po_lG4sBvdrCjsKzh,2026-11-15
+ch_pBhj9OsYZ0nawI,charge,ch_pBhj9OsYZ0nawI,27.77,1.11,26.66,usd,1794603539,Christopher Cole,po_lG4sBvdrCjsKzh,2026-11-15
+ch_blzRJVoZjYLDHx,charge,ch_blzRJVoZjYLDHx,215.17,6.54,208.63,usd,2026-11-13 21:03:08,Jose Richardson,po_lG4sBvdrCjsKzh,2026-11-15
+ch_zd4gbrr71AG0YO,charge,ch_zd4gbrr71AG0YO,210.46,6.40,204.06,usd,2026-11-13 22:05:50,Susan Newman,po_lG4sBvdrCjsKzh,2026-11-15
+ch_FtgDD6WiYNgrWe,charge,ch_FtgDD6WiYNgrWe,63.88,2.15,61.73,usd,2026-11-13 22:15:16,Caleb Galloway,po_lG4sBvdrCjsKzh,2026-11-15
+ch_49itUkAeYWpJnj,charge,ch_49itUkAeYWpJnj,62.81,2.12,60.69,usd,1794612438,Alison E. Allen,po_lG4sBvdrCjsKzh,2026-11-15
+ch_a6oDF6E9MnZm9C,charge,ch_a6oDF6E9MnZm9C,67.36,2.25,65.11,usd,2026-11-14 00:21:19,Brian Anderson,po_lG4sBvdrCjsKzh,2026-11-15
+ch_EGQwGIBKpx17Nz,charge,ch_EGQwGIBKpx17Nz,210.59,6.41,204.18,usd,2026-11-14 04:05:33,Alisha Peck,po_lG4sBvdrCjsKzh,2026-11-15
+ch_9XU0AsbteDejXC,charge,ch_9XU0AsbteDejXC,129.54,4.06,125.48,usd,2026-11-14 15:26:40,Rebecca Davies,po_FAGP8vafSzeYIN,2026-11-16
+ch_RdQnu5BvV73Cu8,charge,ch_RdQnu5BvV73Cu8,176.04,5.41,170.63,usd,2026-11-14 17:41:43,Dylan King,po_FAGP8vafSzeYIN,2026-11-16
+ch_DAa5n0CUFGudob,charge,ch_DAa5n0CUFGudob,151.47,4.69,146.78,usd,2026-11-14 18:09:01,Jesse Hurt,po_FAGP8vafSzeYIN,2026-11-16
+ch_sWtsuokNpbtWS1,charge,ch_sWtsuokNpbtWS1,57.16,1.96,55.20,usd,2026-11-14 18:10:03,Elizabeth Buckley,po_FAGP8vafSzeYIN,2026-11-16
+ch_WgexDpPntDSVxB,charge,ch_WgexDpPntDSVxB,110.86,3.51,107.35,usd,1794682833,Summer Finley,po_FAGP8vafSzeYIN,2026-11-16
+ch_tzDqdfkfMRqXTv,charge,ch_tzDqdfkfMRqXTv,120.55,3.80,116.75,usd,2026-11-14 19:00:48,  DEBORAH KAISER ,po_FAGP8vafSzeYIN,2026-11-16
+ch_dVf5i16IdQcO0O,charge,ch_dVf5i16IdQcO0O,254.08,7.67,246.41,usd,2026-11-14 19:21:08,Brian Anderson,po_FAGP8vafSzeYIN,2026-11-16
+ch_eK6JwRBkDbPjw7,charge,ch_eK6JwRBkDbPjw7,198.37,6.05,192.32,usd,2026-11-14 22:27:58,Gary Wilson,po_FAGP8vafSzeYIN,2026-11-16
+ch_mpKVw0OkeCPVc3,charge,ch_mpKVw0OkeCPVc3,227.15,6.89,220.26,usd,1794702486,Lori Hicks,po_FAGP8vafSzeYIN,2026-11-16
+ch_qeakRaoqS9bh58,charge,ch_qeakRaoqS9bh58,194.18,5.93,188.25,usd,2026-11-15 00:42:30,Jasmine Fields,po_FAGP8vafSzeYIN,2026-11-16
+ch_QM3mtPqjoVZS7X,charge,ch_QM3mtPqjoVZS7X,196.41,6.00,190.41,usd,2026-11-15 01:06:43,Eric Griffin,po_FAGP8vafSzeYIN,2026-11-16
+ch_HyiUwRxEw9N2hF,charge,ch_HyiUwRxEw9N2hF,257.15,7.76,249.39,usd,2026-11-15 01:45:14,Denise Marsh,po_FAGP8vafSzeYIN,2026-11-16
+ch_nUXn29AxS5msuT,charge,ch_nUXn29AxS5msuT,74.93,2.47,72.46,usd,1794750038,Jason Martin,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_JaVL37u0Yqwxvx,charge,ch_JaVL37u0Yqwxvx,110.83,3.51,107.32,usd,2026-11-15 14:25:42,Deborah Kaiser,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_Pd3ktW172H4X08,charge,ch_Pd3ktW172H4X08,46.49,1.65,44.84,usd,2026-11-15 14:43:12,John Baker,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_N3Up5X9TUYpOx0,charge,ch_N3Up5X9TUYpOx0,27.95,1.11,26.84,usd,2026-11-15 16:09:31,Erin Y. Patterson,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_3CIf66SxolYVym,charge,ch_3CIf66SxolYVym,168.29,5.18,163.11,usd,1794768106,Mary Wilson,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_1FXbFYR8MtT0QO,charge,ch_1FXbFYR8MtT0QO,154.83,4.79,150.04,usd,2026-11-15 19:55:12,Brent D. Harris,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_7tN3D3Tt2JgKZG,charge,ch_7tN3D3Tt2JgKZG,112.19,3.55,108.64,usd,2026-11-15 22:38:38,Anthony Ramirez,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_f7drVigekGZkkV,charge,ch_f7drVigekGZkkV,38.88,1.43,37.45,usd,2026-11-15 23:04:23,Tyrone W. Craig,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_mH5O1OJCJbi9ls,charge,ch_mH5O1OJCJbi9ls,61.26,2.08,59.18,usd,2026-11-16 00:29:35,Julia Trores,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_UZTwdh23bwMEd1,charge,ch_UZTwdh23bwMEd1,175.06,5.38,169.68,usd,2026-11-16 03:36:39,Brianna Baker,po_WUSZ3Tcfp1o1XB,2026-11-17
+ch_MsknfltFlDB8E6,charge,ch_MsknfltFlDB8E6,234.56,7.10,227.46,usd,2026-11-16 15:04:21,Theresa L. Williams,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_FFovxegTuR0OCZ,charge,ch_FFovxegTuR0OCZ,259.06,7.81,251.25,usd,1794848576,Claire Hunt,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_5d6BfeXQiCN9uV,charge,ch_5d6BfeXQiCN9uV,206.19,6.28,199.91,usd,2026-11-16 17:06:28,Tina Sandoval,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_v6Iylh3XbuDEw3,charge,ch_v6Iylh3XbuDEw3,33.85,1.28,32.57,usd,2026-11-16 18:44:33,Mary Wilson,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_gmw6mh1uzBDbP3,charge,ch_gmw6mh1uzBDbP3,66.14,2.22,63.92,usd,2026-11-16 20:21:45,Aaron Christensen,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_enTitnBh84giI8,charge,ch_enTitnBh84giI8,52.74,1.83,50.91,usd,2026-11-16 21:58:30,Gwendolyn A. Haas,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_u6hpLJ1bXeYMa3,charge,ch_u6hpLJ1bXeYMa3,56.42,1.94,54.48,usd,1794876034,Laura Hale,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_MOBM4WH2aBbNOF,charge,ch_MOBM4WH2aBbNOF,182.48,5.59,176.89,usd,2026-11-17 01:11:03,  MICHAEL UNDERWOOD ,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_4kWHoYok28SgCK,charge,ch_4kWHoYok28SgCK,27.84,1.11,26.73,usd,2026-11-17 03:33:54,Shannon Adms,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_a2LxZ3kbO2gJdd,charge,ch_a2LxZ3kbO2gJdd,114.88,3.63,111.25,usd,2026-11-17 03:53:36,Benjamin Maxwell,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_lU1xf2UL8cdhbR,charge,ch_lU1xf2UL8cdhbR,167.04,5.14,161.90,usd,2026-11-17 04:15:17,Nathaniel Rivera,po_kf4eIhPqUvU0UJ,2026-11-18
+ch_SSnCjnjBbiQLon,charge,ch_SSnCjnjBbiQLon,106.41,3.39,103.02,usd,2026-11-17 10:08:22,John Andrews,po_dHFLs9O083VhQ5,2026-11-19
+ch_DJ8j3l9nPMaJuN,charge,ch_DJ8j3l9nPMaJuN,251.81,7.60,244.21,usd,1794926549,Leslie Hill,po_dHFLs9O083VhQ5,2026-11-19
+ch_iNxpYcDf03cCDS,charge,ch_iNxpYcDf03cCDS,166.92,5.14,161.78,usd,2026-11-17 15:30:06,David Ramos,po_dHFLs9O083VhQ5,2026-11-19
+ch_IikxQaXWFaXzPJ,charge,ch_IikxQaXWFaXzPJ,45.85,1.63,44.22,usd,2026-11-17 18:51:10,Courtney Meza,po_dHFLs9O083VhQ5,2026-11-19
+ch_DFSQ7MjOUaQMQy,charge,ch_DFSQ7MjOUaQMQy,87.67,2.84,84.83,usd,2026-11-17 22:12:08,Michael Smith,po_dHFLs9O083VhQ5,2026-11-19
+ch_t343D5IgE8uvfx,charge,ch_t343D5IgE8uvfx,119.08,3.75,115.33,usd,2026-11-17 22:40:07,Susan Hernadez,po_dHFLs9O083VhQ5,2026-11-19
+re_6FHCzQgQ5VHvgf,refund,ch_QLwCmiDmL8ozZE,-118.04,0.00,-118.04,usd,2026-11-17 23:00:00,Luis Cox,po_dHFLs9O083VhQ5,2026-11-19
+ch_8VNH0Bg4XQUoCZ,charge,ch_8VNH0Bg4XQUoCZ,71.64,2.38,69.26,usd,2026-11-17 23:46:22,Scott White,po_dHFLs9O083VhQ5,2026-11-19
+ch_VQOrNtQR7cZYsL,charge,ch_VQOrNtQR7cZYsL,98.06,3.14,94.92,usd,2026-11-18 00:36:46,Lesliie Hill,po_dHFLs9O083VhQ5,2026-11-19
+ch_7xHtbmhrNI6Qw6,charge,ch_7xHtbmhrNI6Qw6,136.19,4.25,131.94,usd,2026-11-18 00:57:19,Jammes Flores,po_dHFLs9O083VhQ5,2026-11-19
+ch_grh2BTpTOgESnO,charge,ch_grh2BTpTOgESnO,82.07,2.68,79.39,usd,2026-11-18 01:47:53,Alison Allen,po_dHFLs9O083VhQ5,2026-11-19
+ch_j1Er5f5UjVJ4KA,charge,ch_j1Er5f5UjVJ4KA,78.99,2.59,76.40,usd,2026-11-18 03:36:46,Daniel Castro,po_dHFLs9O083VhQ5,2026-11-19
+ch_PkllsSRKAmeFPU,charge,ch_PkllsSRKAmeFPU,155.24,4.80,150.44,usd,2026-11-18 14:02:26,Matthew Baker,po_K70rwSwVg2J7ui,2026-11-20
+ch_KADc89d9oc5mqV,charge,ch_KADc89d9oc5mqV,115.27,3.64,111.63,usd,2026-11-18 17:57:38,Michele Robets,po_K70rwSwVg2J7ui,2026-11-20
+ch_gFEmPEYs5YDiDh,charge,ch_gFEmPEYs5YDiDh,20.99,0.91,20.08,usd,2026-11-18 20:10:29,Daniel Castro,po_K70rwSwVg2J7ui,2026-11-20
+ch_gXhtJfECUToi5a,charge,ch_gXhtJfECUToi5a,23.32,0.98,22.34,usd,2026-11-18 20:45:43,Brandy Srtong,po_K70rwSwVg2J7ui,2026-11-20
+ch_AtF6pjsu4RAkch,charge,ch_AtF6pjsu4RAkch,161.92,5.00,156.92,usd,2026-11-18 21:01:41,Rita Ramos,po_K70rwSwVg2J7ui,2026-11-20
+ch_59QSadA8tJaz3K,charge,ch_59QSadA8tJaz3K,147.26,4.57,142.69,usd,2026-11-18 22:07:05,Rachel Roberts,po_K70rwSwVg2J7ui,2026-11-20
+ch_gzHrwpPucz0efd,charge,ch_gzHrwpPucz0efd,116.25,3.67,112.58,usd,2026-11-18 23:02:03,Jacob Boyle,po_K70rwSwVg2J7ui,2026-11-20
+ch_94nnhKT7Px9bKR,charge,ch_94nnhKT7Px9bKR,67.41,2.25,65.16,usd,2026-11-19 02:39:06,Andre Stevens,po_K70rwSwVg2J7ui,2026-11-20
+ch_8cSXgtdKSvRwSr,charge,ch_8cSXgtdKSvRwSr,143.42,4.46,138.96,usd,2026-11-19 03:09:26,Monica Lambert,po_K70rwSwVg2J7ui,2026-11-20
+ch_YWrccGUlzomqCo,charge,ch_YWrccGUlzomqCo,78.14,2.57,75.57,usd,2026-11-19 03:40:49,Robert Cain,po_K70rwSwVg2J7ui,2026-11-20
+ch_qjwP799MOjTIw3,charge,ch_qjwP799MOjTIw3,244.66,7.40,237.26,usd,2026-11-19 04:11:04,Samantha Scott,po_K70rwSwVg2J7ui,2026-11-20
+ch_F0fCoB94aouyOA,charge,ch_F0fCoB94aouyOA,221.70,6.73,214.97,usd,2026-11-19 13:10:59,Tyler Lopez,po_YQBr3NHboRb0Ht,2026-11-21
+ch_3civA7rjjNSvdP,charge,ch_3civA7rjjNSvdP,190.23,5.82,184.41,usd,1795097337,Nathaniel Rievra,po_YQBr3NHboRb0Ht,2026-11-21
+ch_I5B7W0HtmThvI9,charge,ch_I5B7W0HtmThvI9,258.56,7.80,250.76,usd,2026-11-19 15:20:22,Matthew Fisher,po_YQBr3NHboRb0Ht,2026-11-21
+ch_cXYqWD9dxoMW0H,charge,ch_cXYqWD9dxoMW0H,64.45,2.17,62.28,usd,1795115491,Johnny Reed,po_YQBr3NHboRb0Ht,2026-11-21
+ch_uQMlbPLsm14oKJ,charge,ch_uQMlbPLsm14oKJ,38.67,1.42,37.25,usd,1795123124,  DANIEL JONES ,po_YQBr3NHboRb0Ht,2026-11-21
+ch_3AlVxh3ByKpbyx,charge,ch_3AlVxh3ByKpbyx,183.95,5.63,178.32,usd,2026-11-19 21:41:08,Andrew Murray,po_YQBr3NHboRb0Ht,2026-11-21
+ch_8VU62t2Qe4lazC,charge,ch_8VU62t2Qe4lazC,109.83,3.49,106.34,usd,2026-11-20 01:22:29,James Davis,po_YQBr3NHboRb0Ht,2026-11-21
+ch_bptQT1RCfwOZ8A,charge,ch_bptQT1RCfwOZ8A,37.48,1.39,36.09,usd,2026-11-20 02:48:37,Jason Martin,po_YQBr3NHboRb0Ht,2026-11-21
+ch_T1Nj2ShxPacv29,charge,ch_T1Nj2ShxPacv29,141.08,4.39,136.69,usd,2026-11-20 02:53:37,Eric Morn,po_YQBr3NHboRb0Ht,2026-11-21
+ch_Qqdwc7GP7XougX,charge,ch_Qqdwc7GP7XougX,81.27,2.66,78.61,usd,2026-11-20 03:12:50,Daniel Castro,po_YQBr3NHboRb0Ht,2026-11-21
+ch_8kFEx1m2wuMIrf,charge,ch_8kFEx1m2wuMIrf,225.52,6.84,218.68,usd,2026-11-20 04:32:52,Tara Santos,po_YQBr3NHboRb0Ht,2026-11-21
+ch_FzPlGrVRWGp5Fx,charge,ch_FzPlGrVRWGp5Fx,108.79,3.45,105.34,usd,2026-11-20 04:46:55,Tara Santos,po_YQBr3NHboRb0Ht,2026-11-21
+ch_a3BZQH1m3vbuee,charge,ch_a3BZQH1m3vbuee,66.23,2.22,64.01,usd,2026-11-20 14:05:30,Reebecca Davies,po_rE0n9L0IVZF5iR,2026-11-22
+ch_XCvEMVXRyjE45j,charge,ch_XCvEMVXRyjE45j,133.46,4.17,129.29,usd,1795189998,Tamara Clark,po_rE0n9L0IVZF5iR,2026-11-22
+ch_PsTfm7L8Iadrt6,charge,ch_PsTfm7L8Iadrt6,43.92,1.57,42.35,usd,2026-11-20 15:58:16,  MICHAEL MARTINEZ ,po_rE0n9L0IVZF5iR,2026-11-22
+ch_DFWmSvYfrNDxJn,charge,ch_DFWmSvYfrNDxJn,89.26,2.89,86.37,usd,2026-11-20 17:08:29,Jose Richardson,po_rE0n9L0IVZF5iR,2026-11-22
+ch_ZJUwB8YOgLc58T,charge,ch_ZJUwB8YOgLc58T,186.68,5.71,180.97,usd,2026-11-20 17:46:29,Claire Mccullough,po_rE0n9L0IVZF5iR,2026-11-22
+ch_xTbn7QPEDmkORq,charge,ch_xTbn7QPEDmkORq,45.08,1.61,43.47,usd,2026-11-20 18:10:34,Jessica Bright,po_rE0n9L0IVZF5iR,2026-11-22
+ch_VO1sHSTgqsm8W6,charge,ch_VO1sHSTgqsm8W6,25.47,1.04,24.43,usd,2026-11-20 18:23:33,Alice Aguilar,po_rE0n9L0IVZF5iR,2026-11-22
+ch_1iRCWCm7rUZpRy,charge,ch_1iRCWCm7rUZpRy,26.33,1.06,25.27,usd,2026-11-20 19:14:33,Scott White,po_rE0n9L0IVZF5iR,2026-11-22
+re_ZCRUUfeE1VHT0D,refund,ch_t343D5IgE8uvfx,-48.62,0.00,-48.62,usd,2026-11-20 22:40:07,Susan Hernadez,po_rE0n9L0IVZF5iR,2026-11-22
+re_eyd4t99b1e2ox8,refund,ch_MOBM4WH2aBbNOF,-15.09,0.00,-15.09,usd,2026-11-21 01:11:03,  MICHAEL UNDERWOOD ,po_rE0n9L0IVZF5iR,2026-11-22
+ch_iPhkb3na9mGwqk,charge,ch_iPhkb3na9mGwqk,154.78,4.79,149.99,usd,2026-11-21 01:41:10,Joseeph Wright,po_rE0n9L0IVZF5iR,2026-11-22
+ch_2B3OgA09NK6kvg,charge,ch_2B3OgA09NK6kvg,101.92,3.26,98.66,usd,2026-11-21 13:29:22,Stephanie Allison,po_23KLEoLgyDhwhY,2026-11-23
+ch_YUPKGUrZ4Yndn7,charge,ch_YUPKGUrZ4Yndn7,202.45,6.17,196.28,usd,1795268033,Tamara Clark,po_23KLEoLgyDhwhY,2026-11-23
+ch_1ew28aMN0DisST,charge,ch_1ew28aMN0DisST,41.16,1.49,39.67,usd,2026-11-21 14:02:19,Michael Smith,po_23KLEoLgyDhwhY,2026-11-23
+ch_QjITg01dpfpfEp,charge,ch_QjITg01dpfpfEp,190.88,5.84,185.04,usd,2026-11-21 14:36:21,Lori Reynolds,po_23KLEoLgyDhwhY,2026-11-23
+ch_hnaugRW9mcUz5y,charge,ch_hnaugRW9mcUz5y,59.23,2.02,57.21,usd,2026-11-21 15:37:32,Tamara Clrak,po_23KLEoLgyDhwhY,2026-11-23
+ch_asxSGoedecsXQk,charge,ch_asxSGoedecsXQk,249.64,7.54,242.10,usd,2026-11-21 18:32:05,Sue West,po_23KLEoLgyDhwhY,2026-11-23
+ch_sXiII3RkPf8ACZ,charge,ch_sXiII3RkPf8ACZ,238.30,7.21,231.09,usd,2026-11-21 22:04:42,Robert Warren,po_23KLEoLgyDhwhY,2026-11-23
+ch_zFjn1yjlJlDHBF,charge,ch_zFjn1yjlJlDHBF,208.95,6.36,202.59,usd,2026-11-22 04:55:51,Jennifer Wiliams,po_23KLEoLgyDhwhY,2026-11-23
+ch_L1gdRKSrElBrKs,charge,ch_L1gdRKSrElBrKs,108.01,3.43,104.58,usd,1795361350,Jacob J. Boyle,po_RKAXUsEy7x9OYk,2026-11-24
+ch_IzcB4sKSd5gsSb,charge,ch_IzcB4sKSd5gsSb,169.96,5.23,164.73,usd,2026-11-22 15:32:46,Daniel Csatro,po_RKAXUsEy7x9OYk,2026-11-24
+ch_iHhYapRwQ5ykOs,charge,ch_iHhYapRwQ5ykOs,102.33,3.27,99.06,usd,2026-11-22 20:30:05,Sccott White,po_RKAXUsEy7x9OYk,2026-11-24
+ch_ZyUrgcB2mBVrjG,charge,ch_ZyUrgcB2mBVrjG,245.17,7.41,237.76,usd,2026-11-22 20:31:37,William Lee,po_RKAXUsEy7x9OYk,2026-11-24
+ch_nCBNWf6yoKCAPf,charge,ch_nCBNWf6yoKCAPf,90.96,2.94,88.02,usd,2026-11-22 20:33:04,Gregory Hall,po_RKAXUsEy7x9OYk,2026-11-24
+ch_bSwlyFzhGs7xAo,charge,ch_bSwlyFzhGs7xAo,215.29,6.54,208.75,usd,2026-11-22 21:36:23,  ELIZABETH BUCKLEY ,po_RKAXUsEy7x9OYk,2026-11-24
+ch_kjJnugjSn0u0sq,charge,ch_kjJnugjSn0u0sq,98.84,3.17,95.67,usd,2026-11-22 21:38:58,Daale Walters,po_RKAXUsEy7x9OYk,2026-11-24
+ch_fGvwtZstp4FKLo,charge,ch_fGvwtZstp4FKLo,59.41,2.02,57.39,usd,2026-11-22 22:17:04,Jonathon Schwartz,po_RKAXUsEy7x9OYk,2026-11-24
+ch_9C0oUS6Z2qWDtw,charge,ch_9C0oUS6Z2qWDtw,184.75,5.66,179.09,usd,1795389055,Jullia Torres,po_RKAXUsEy7x9OYk,2026-11-24
+ch_OQcl7yAxRTOyJF,charge,ch_OQcl7yAxRTOyJF,178.23,5.47,172.76,usd,2026-11-22 23:34:53,Brandy Strong,po_RKAXUsEy7x9OYk,2026-11-24
+ch_fbFNYILer8BKt7,charge,ch_fbFNYILer8BKt7,233.83,7.08,226.75,usd,2026-11-23 00:07:15,Alexandra Fleming,po_RKAXUsEy7x9OYk,2026-11-24
+ch_Nk8keCbDz7z0WK,charge,ch_Nk8keCbDz7z0WK,256.09,7.73,248.36,usd,2026-11-23 16:13:59,Nathaniel Blanchard,po_uM8mKUIqnXCyPY,2026-11-25
+ch_KJaxqMeHxEzgTX,charge,ch_KJaxqMeHxEzgTX,85.95,2.79,83.16,usd,2026-11-23 16:42:03,Roger Serrano,po_uM8mKUIqnXCyPY,2026-11-25
+ch_x92h0bSYRIYjHq,charge,ch_x92h0bSYRIYjHq,193.00,5.90,187.10,usd,2026-11-23 17:47:08,Gary Martin,po_uM8mKUIqnXCyPY,2026-11-25
+ch_oa1ZgVVNZ9uZ5t,charge,ch_oa1ZgVVNZ9uZ5t,127.84,4.01,123.83,usd,2026-11-23 20:43:40,  LORI DONALDSON ,po_uM8mKUIqnXCyPY,2026-11-25
+ch_CJ5QkhUQRmmPlu,charge,ch_CJ5QkhUQRmmPlu,250.90,7.58,243.32,usd,2026-11-23 21:47:47,Nathan Long,po_uM8mKUIqnXCyPY,2026-11-25
+ch_zd2acWAn9b001E,charge,ch_zd2acWAn9b001E,84.26,2.74,81.52,usd,2026-11-23 22:46:51,Daniel Moore,po_uM8mKUIqnXCyPY,2026-11-25
+ch_L5YJu5xguR5OP6,charge,ch_L5YJu5xguR5OP6,249.30,7.53,241.77,usd,1795479068,Johnnny Reed,po_uM8mKUIqnXCyPY,2026-11-25
+ch_B27jB07rwGXdhZ,charge,ch_B27jB07rwGXdhZ,237.74,7.19,230.55,usd,2026-11-24 01:01:30,Jesse Gilespie,po_uM8mKUIqnXCyPY,2026-11-25
+ch_5dujisRJhXFiYY,charge,ch_5dujisRJhXFiYY,222.73,6.76,215.97,usd,2026-11-24 02:44:38,John Hill,po_uM8mKUIqnXCyPY,2026-11-25
+ch_H5J4J9bCIT8MDN,charge,ch_H5J4J9bCIT8MDN,255.37,7.71,247.66,usd,2026-11-24 02:45:53,  JONATHON SCHWARTZ ,po_uM8mKUIqnXCyPY,2026-11-25
+ch_at2dWbOXoxoRGL,charge,ch_at2dWbOXoxoRGL,62.87,2.12,60.75,usd,2026-11-24 10:29:01,Debbie Torres,po_jGRRd47CaacAUz,2026-11-26
+ch_LMkpFaRXrHE22A,charge,ch_LMkpFaRXrHE22A,56.92,1.95,54.97,usd,1795536253,Daniel Jones,po_jGRRd47CaacAUz,2026-11-26
+ch_mXTf8nxzJ36Nwg,charge,ch_mXTf8nxzJ36Nwg,223.01,6.77,216.24,usd,2026-11-24 19:33:26,Alisha Peck,po_jGRRd47CaacAUz,2026-11-26
+ch_XHBfylm5a4yhCd,charge,ch_XHBfylm5a4yhCd,78.51,2.58,75.93,usd,1795553463,Deborah Kaiser,po_jGRRd47CaacAUz,2026-11-26
+ch_rpHi13pRPhWVsg,charge,ch_rpHi13pRPhWVsg,234.53,7.10,227.43,usd,2026-11-24 21:42:13,Stephhanie Allison,po_jGRRd47CaacAUz,2026-11-26
+re_VLq486uYQ0XCyX,refund,ch_n8oLGhcKfxV5Wb,-100.75,0.00,-100.75,usd,2026-11-24 23:00:00,Catherine Murphy,po_jGRRd47CaacAUz,2026-11-26
+ch_03xhNT5OtFrBD4,charge,ch_03xhNT5OtFrBD4,219.31,6.66,212.65,usd,2026-11-24 23:49:02,Michael Patterson,po_jGRRd47CaacAUz,2026-11-26
+ch_YdsenEs3zeTkmf,charge,ch_YdsenEs3zeTkmf,197.59,6.03,191.56,usd,2026-11-25 00:34:35,Renee Casey,po_jGRRd47CaacAUz,2026-11-26
+ch_mKBvCw02ezshBB,charge,ch_mKBvCw02ezshBB,168.42,5.18,163.24,usd,2026-11-25 02:31:23,Nancy K. Edwards,po_jGRRd47CaacAUz,2026-11-26
+ch_Dx56BJ1pqgFVjA,charge,ch_Dx56BJ1pqgFVjA,234.47,7.10,227.37,usd,2026-11-25 02:34:09,Brent Harris,po_jGRRd47CaacAUz,2026-11-26
+ch_29Vc2Pr5Z3pJxs,charge,ch_29Vc2Pr5Z3pJxs,114.56,3.62,110.94,usd,2026-11-25 03:29:02,Edwin Burns,po_jGRRd47CaacAUz,2026-11-26
+ch_8zvzk6KHAptEB8,charge,ch_8zvzk6KHAptEB8,141.95,4.42,137.53,usd,2026-11-25 03:34:23,Katie Y. Williams,po_jGRRd47CaacAUz,2026-11-26
+ch_a2bHyVtmWIUEcV,charge,ch_a2bHyVtmWIUEcV,170.11,5.23,164.88,usd,1795620537,John Hill,po_rn7CptHFtVsZGg,2026-11-27
+ch_63ViSYVeswqoYI,charge,ch_63ViSYVeswqoYI,172.29,5.30,166.99,usd,2026-11-25 16:47:04,Rachel Roberts,po_rn7CptHFtVsZGg,2026-11-27
+ch_i2Lg52cRoHZvEP,charge,ch_i2Lg52cRoHZvEP,131.28,4.11,127.17,usd,2026-11-25 17:23:07,Maria Martin,po_rn7CptHFtVsZGg,2026-11-27
+ch_vO8TnoWXqvTOrF,charge,ch_vO8TnoWXqvTOrF,213.92,6.50,207.42,usd,2026-11-25 18:10:36,Deborah Hubbard,po_rn7CptHFtVsZGg,2026-11-27
+ch_NvFAf5EwGYcAMq,charge,ch_NvFAf5EwGYcAMq,215.14,6.54,208.60,usd,2026-11-25 19:31:17,Patricia Burton,po_rn7CptHFtVsZGg,2026-11-27
+ch_seIOncEcTMrBol,charge,ch_seIOncEcTMrBol,142.34,4.43,137.91,usd,2026-11-25 19:43:32,Jasmine Fields,po_rn7CptHFtVsZGg,2026-11-27
+ch_aB1WSsoRsSvVJY,charge,ch_aB1WSsoRsSvVJY,32.88,1.25,31.63,usd,2026-11-25 21:18:15,Austin Brown,po_rn7CptHFtVsZGg,2026-11-27
+ch_lScqhjGkXfM1hn,charge,ch_lScqhjGkXfM1hn,206.72,6.29,200.43,usd,2026-11-25 22:49:01,Dalle Walters,po_rn7CptHFtVsZGg,2026-11-27
+ch_RsQiVXM0rEl49y,charge,ch_RsQiVXM0rEl49y,72.31,2.40,69.91,usd,2026-11-26 00:37:45,Summer Finley,po_rn7CptHFtVsZGg,2026-11-27
+ch_TJkThUjfpFq26r,charge,ch_TJkThUjfpFq26r,129.83,4.07,125.76,usd,2026-11-26 01:33:18,Jasmine Fields,po_rn7CptHFtVsZGg,2026-11-27
+ch_tikyhxIIzXfu51,charge,ch_tikyhxIIzXfu51,183.19,5.61,177.58,usd,2026-11-26 13:03:35,  BENJAMIN BARNETT ,po_0RDLBwVzyFw3id,2026-11-28
+ch_0zI0m1bHJj5Blz,charge,ch_0zI0m1bHJj5Blz,208.34,6.34,202.00,usd,2026-11-26 13:25:41,Benjamin Hamilton,po_0RDLBwVzyFw3id,2026-11-28
+ch_OWFI5OOKEUJhAA,charge,ch_OWFI5OOKEUJhAA,248.33,7.50,240.83,usd,2026-11-26 13:43:35,  JAMES HARRIS ,po_0RDLBwVzyFw3id,2026-11-28
+ch_OJ3FF9nbuthzc5,charge,ch_OJ3FF9nbuthzc5,207.74,6.32,201.42,usd,2026-11-26 14:06:04,Justin Walls,po_0RDLBwVzyFw3id,2026-11-28
+ch_l7fgsEL9ZWPRdU,charge,ch_l7fgsEL9ZWPRdU,187.50,5.74,181.76,usd,2026-11-26 14:30:31,Andrew Rivera,po_0RDLBwVzyFw3id,2026-11-28
+ch_f5giPNYQ5daoWj,charge,ch_f5giPNYQ5daoWj,103.95,3.31,100.64,usd,2026-11-26 14:52:43,William Schwartz,po_0RDLBwVzyFw3id,2026-11-28
+ch_kxfOZbdlsY17Fj,charge,ch_kxfOZbdlsY17Fj,171.94,5.29,166.65,usd,2026-11-26 15:13:15,Leslie Hill,po_0RDLBwVzyFw3id,2026-11-28
+ch_SH5Pmoovyraz5W,charge,ch_SH5Pmoovyraz5W,192.89,5.89,187.00,usd,2026-11-26 15:50:59,  AUSTIN BROWN ,po_0RDLBwVzyFw3id,2026-11-28
+ch_9gavvLg0u4usk7,charge,ch_9gavvLg0u4usk7,216.91,6.59,210.32,usd,2026-11-26 16:00:33,Chad Yang,po_0RDLBwVzyFw3id,2026-11-28
+ch_QxvjZCYvtFU2vQ,charge,ch_QxvjZCYvtFU2vQ,169.32,5.21,164.11,usd,2026-11-26 17:02:48,  CHARLES BAKER ,po_0RDLBwVzyFw3id,2026-11-28
+ch_RW48AnSBJW6ViR,charge,ch_RW48AnSBJW6ViR,209.59,6.38,203.21,usd,2026-11-26 17:14:13,Donald Mills,po_0RDLBwVzyFw3id,2026-11-28
+ch_2nzUNiQCDcImu4,charge,ch_2nzUNiQCDcImu4,171.23,5.27,165.96,usd,2026-11-26 17:34:56,Matthew Nelson,po_0RDLBwVzyFw3id,2026-11-28
+re_XoNbfREgD6yIAF,refund,ch_vO8TnoWXqvTOrF,-36.15,0.00,-36.15,usd,2026-11-26 18:10:36,Deborah Hubbard,po_0RDLBwVzyFw3id,2026-11-28
+ch_KBn3fL0TG7Te2b,charge,ch_KBn3fL0TG7Te2b,179.77,5.51,174.26,usd,2026-11-26 18:40:00,Dylan King,po_0RDLBwVzyFw3id,2026-11-28
+ch_Hpg7UW0BolSY6v,charge,ch_Hpg7UW0BolSY6v,205.44,6.26,199.18,usd,1795719316,John Hill,po_0RDLBwVzyFw3id,2026-11-28
+ch_ud3ZopRXDyoX11,charge,ch_ud3ZopRXDyoX11,101.84,3.25,98.59,usd,2026-11-26 20:11:57,Michelle V. Robinson,po_0RDLBwVzyFw3id,2026-11-28
+ch_WmVbEEmF8QC7nV,charge,ch_WmVbEEmF8QC7nV,184.36,5.65,178.71,usd,2026-11-26 20:19:24,Jimmy K. Wright,po_0RDLBwVzyFw3id,2026-11-28
+ch_kqGYKAp8Uvc8p0,charge,ch_kqGYKAp8Uvc8p0,56.81,1.95,54.86,usd,2026-11-26 20:32:24,Tara Sntos,po_0RDLBwVzyFw3id,2026-11-28
+ch_PA867fRTLa5BKY,charge,ch_PA867fRTLa5BKY,95.52,3.07,92.45,usd,1795728159,Benjamin Casey,po_0RDLBwVzyFw3id,2026-11-28
+ch_Qxqi2wRCGmkuQH,charge,ch_Qxqi2wRCGmkuQH,132.52,4.14,128.38,usd,2026-11-26 21:28:01,Benjjamin Hamilton,po_0RDLBwVzyFw3id,2026-11-28
+ch_NvchIksM3FpKrW,charge,ch_NvchIksM3FpKrW,146.45,4.55,141.90,usd,2026-11-26 22:13:05,Jose Moran,po_0RDLBwVzyFw3id,2026-11-28
+ch_GjqsLBuhEkhcJj,charge,ch_GjqsLBuhEkhcJj,157.99,4.88,153.11,usd,2026-11-26 22:17:35,Alisha Peck,po_0RDLBwVzyFw3id,2026-11-28
+ch_IKBie1MROAc5r4,charge,ch_IKBie1MROAc5r4,100.60,3.22,97.38,usd,2026-11-26 23:07:48,Susan Bush,po_0RDLBwVzyFw3id,2026-11-28
+ch_oOOBH05JGHE09n,charge,ch_oOOBH05JGHE09n,48.87,1.72,47.15,usd,2026-11-26 23:12:37,Ryan K. Wiggins,po_0RDLBwVzyFw3id,2026-11-28
+ch_WIRU70LSuqLoWf,charge,ch_WIRU70LSuqLoWf,179.00,5.49,173.51,usd,2026-11-26 23:30:01,Craig Cox,po_0RDLBwVzyFw3id,2026-11-28
+ch_IM1JLju1bgl6A6,charge,ch_IM1JLju1bgl6A6,135.29,4.22,131.07,usd,2026-11-26 23:53:05,Jeffrey Perez,po_0RDLBwVzyFw3id,2026-11-28
+ch_EK02ziVkWz2F5r,charge,ch_EK02ziVkWz2F5r,224.78,6.82,217.96,usd,2026-11-27 00:10:56,Shelia Dunn,po_0RDLBwVzyFw3id,2026-11-28
+ch_7a3SE0juSZx9Oc,charge,ch_7a3SE0juSZx9Oc,209.65,6.38,203.27,usd,2026-11-27 00:14:59,Robert Cain,po_0RDLBwVzyFw3id,2026-11-28
+ch_NkC1yg6uNFbS51,charge,ch_NkC1yg6uNFbS51,114.43,3.62,110.81,usd,2026-11-27 01:35:27,Caleeb Galloway,po_0RDLBwVzyFw3id,2026-11-28
+ch_C8tnFanzpuHeHR,charge,ch_C8tnFanzpuHeHR,69.43,2.31,67.12,usd,2026-11-27 01:40:26,James Diaz,po_0RDLBwVzyFw3id,2026-11-28
+ch_NwegHsMXCqvYZl,charge,ch_NwegHsMXCqvYZl,18.65,0.84,17.81,usd,2026-11-27 02:43:56,Mariio Hernandez,po_0RDLBwVzyFw3id,2026-11-28
+ch_5pkNOFl2gkoFDI,charge,ch_5pkNOFl2gkoFDI,259.99,7.84,252.15,usd,2026-11-27 03:24:17,Mark K. Holmes,po_0RDLBwVzyFw3id,2026-11-28
+ch_562pYbz6pwKoRO,charge,ch_562pYbz6pwKoRO,42.53,1.53,41.00,usd,2026-11-27 03:42:12,Eric Moran,po_0RDLBwVzyFw3id,2026-11-28
+ch_nLKB2SkYs08jwd,charge,ch_nLKB2SkYs08jwd,152.33,4.72,147.61,usd,2026-11-27 03:43:17,Jillian King,po_0RDLBwVzyFw3id,2026-11-28
+ch_8YaZotIW5cBhMi,charge,ch_8YaZotIW5cBhMi,256.20,7.73,248.47,usd,2026-11-27 04:26:31,Racheel Deleon,po_0RDLBwVzyFw3id,2026-11-28
+ch_JGqCm1pbNPqEw3,charge,ch_JGqCm1pbNPqEw3,177.54,5.45,172.09,usd,2026-11-27 04:28:16,Stephanie Vaughn,po_0RDLBwVzyFw3id,2026-11-28
+ch_EeoX0fPz8xi1E5,charge,ch_EeoX0fPz8xi1E5,157.23,4.86,152.37,usd,1795791209,John Hill,po_t4PESOntarZmSU,2026-11-29
+ch_z7wMHqWapt2Fcs,charge,ch_z7wMHqWapt2Fcs,234.78,7.11,227.67,usd,1795794108,David Walker,po_t4PESOntarZmSU,2026-11-29
+ch_q5Gbvve83YazgS,charge,ch_q5Gbvve83YazgS,228.43,6.92,221.51,usd,2026-11-27 16:55:38,Daniel Jones,po_t4PESOntarZmSU,2026-11-29
+ch_uehlC72DyJGl96,charge,ch_uehlC72DyJGl96,137.05,4.27,132.78,usd,2026-11-27 17:31:17,Maria Martin,po_t4PESOntarZmSU,2026-11-29
+ch_af0ZGo1hua8zVX,charge,ch_af0ZGo1hua8zVX,192.08,5.87,186.21,usd,2026-11-27 17:31:46,Robert Sheman,po_t4PESOntarZmSU,2026-11-29
+ch_NNakok9y1vPFZm,charge,ch_NNakok9y1vPFZm,241.32,7.30,234.02,usd,2026-11-27 20:30:02,Steven Wilson,po_t4PESOntarZmSU,2026-11-29
+ch_hBKQSS9b0tdqog,charge,ch_hBKQSS9b0tdqog,120.07,3.78,116.29,usd,2026-11-27 21:56:36,Daniel Matin,po_t4PESOntarZmSU,2026-11-29
+ch_gnB9utDkyRuXlg,charge,ch_gnB9utDkyRuXlg,138.46,4.32,134.14,usd,2026-11-27 23:02:26,Jennifer Day,po_t4PESOntarZmSU,2026-11-29
+ch_uzUR3t0TJzJegt,charge,ch_uzUR3t0TJzJegt,194.59,5.94,188.65,usd,2026-11-28 00:50:27,Margaret Foley,po_t4PESOntarZmSU,2026-11-29
+ch_9IunNTpQ9y6BO1,charge,ch_9IunNTpQ9y6BO1,182.55,5.59,176.96,usd,2026-11-28 01:28:42,Samantha Scott,po_t4PESOntarZmSU,2026-11-29
+ch_0jjHwYDYQ1iquj,charge,ch_0jjHwYDYQ1iquj,112.13,3.55,108.58,usd,2026-11-28 13:56:52,Marvin Owen,po_3pza2bof1NTMNV,2026-11-30
+ch_lyDRtP8d5bPJ7U,charge,ch_lyDRtP8d5bPJ7U,170.39,5.24,165.15,usd,2026-11-28 16:24:46,Paul King,po_3pza2bof1NTMNV,2026-11-30
+ch_C1nos4PJXIOTHT,charge,ch_C1nos4PJXIOTHT,20.76,0.90,19.86,usd,2026-11-28 21:58:27,Susan Newman,po_3pza2bof1NTMNV,2026-11-30
+ch_fRbch2GMAovNvC,charge,ch_fRbch2GMAovNvC,129.46,4.05,125.41,usd,2026-11-28 22:40:52,Kevin Murray,po_3pza2bof1NTMNV,2026-11-30
+ch_Eao3CmY3hFIhtM,charge,ch_Eao3CmY3hFIhtM,249.76,7.54,242.22,usd,2026-11-28 22:47:44,Nathan Long,po_3pza2bof1NTMNV,2026-11-30
+ch_hzpzAGk1jPiWR9,charge,ch_hzpzAGk1jPiWR9,53.07,1.84,51.23,usd,2026-11-29 03:31:33,Donald S. Williams,po_3pza2bof1NTMNV,2026-11-30
+ch_YGOmJ0s2hBhI85,charge,ch_YGOmJ0s2hBhI85,106.95,3.40,103.55,usd,1795927171,Jerry Johnson,po_3pza2bof1NTMNV,2026-11-30
+ch_L17Kd2koiFKCDi,charge,ch_L17Kd2koiFKCDi,84.27,2.74,81.53,usd,2026-11-29 17:53:30,Chad Davis,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_EH2ewQHEqnPv63,charge,ch_EH2ewQHEqnPv63,84.27,2.74,81.53,usd,2026-11-29 17:59:30,Chad Davis,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_fwjWtzLYj74nui,charge,ch_fwjWtzLYj74nui,109.16,3.47,105.69,usd,2026-11-29 22:37:46,Gary Martin,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_nqE8hnXezWSXh3,charge,ch_nqE8hnXezWSXh3,81.66,2.67,78.99,usd,2026-11-29 22:45:59,Josshua Perry,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_4ADTeWzqs8BTS1,charge,ch_4ADTeWzqs8BTS1,168.49,5.19,163.30,usd,2026-11-29 23:19:56,Ashley O. Clay,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_wbDHtgEekBvFGy,charge,ch_wbDHtgEekBvFGy,219.17,6.66,212.51,usd,2026-11-29 23:57:09,Samantha Scott,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_7NKZuc7HKeUxNr,charge,ch_7NKZuc7HKeUxNr,213.41,6.49,206.92,usd,2026-11-30 01:40:03,Thomas Cooper,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_w04hZRmELnqayS,charge,ch_w04hZRmELnqayS,87.82,2.85,84.97,usd,2026-11-30 02:11:24,Claire Mccullouh,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_r5dtCopjW2hp8n,charge,ch_r5dtCopjW2hp8n,148.68,4.61,144.07,usd,2026-11-30 04:24:07,Stephanie Vaughn,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_Gv6yAH09VHSN78,charge,ch_Gv6yAH09VHSN78,246.67,7.45,239.22,usd,2026-11-30 04:25:04,Micheelle Robinson,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_GWlr9aLfUA5n2o,charge,ch_GWlr9aLfUA5n2o,208.62,6.35,202.27,usd,1796014397,Monica K. Lambert,po_oW9jpe0Sn0c9fj,2026-12-01
+ch_aa8qq1gX3ILaLM,charge,ch_aa8qq1gX3ILaLM,148.82,4.62,144.20,usd,2026-11-30 13:50:43,Diana Turner,po_ePfMs0ar3UcIhT,2026-12-02
+ch_GbjvQfWl09478q,charge,ch_GbjvQfWl09478q,208.54,6.35,202.19,usd,2026-11-30 16:25:05,Sherry O. Johnson,po_ePfMs0ar3UcIhT,2026-12-02
+ch_6EavmMFD5VfbRK,charge,ch_6EavmMFD5VfbRK,108.52,3.45,105.07,usd,1796058949,Robert Cain,po_ePfMs0ar3UcIhT,2026-12-02
+ch_lJwh60WB6LuU43,charge,ch_lJwh60WB6LuU43,101.47,3.24,98.23,usd,2026-11-30 17:22:23,Jennifer Williams,po_ePfMs0ar3UcIhT,2026-12-02
+ch_VEwpZ36peNb1Qu,charge,ch_VEwpZ36peNb1Qu,40.31,1.47,38.84,usd,1796065967,Erin Pattreson,po_ePfMs0ar3UcIhT,2026-12-02
+ch_V7GgRYhFDUZfuf,charge,ch_V7GgRYhFDUZfuf,181.99,5.58,176.41,usd,2026-11-30 20:19:46,Christina Hernandez,po_ePfMs0ar3UcIhT,2026-12-02
+ch_NlKtDSbFtLYCNr,charge,ch_NlKtDSbFtLYCNr,133.33,4.17,129.16,usd,2026-11-30 21:57:54,Joshua Perry,po_ePfMs0ar3UcIhT,2026-12-02
+ch_ofCWhF1sOEERAb,charge,ch_ofCWhF1sOEERAb,115.40,3.65,111.75,usd,2026-11-30 22:24:34,Jason L. Mccann,po_ePfMs0ar3UcIhT,2026-12-02
+ch_ldTrTxyDc4eBdQ,charge,ch_ldTrTxyDc4eBdQ,114.36,3.62,110.74,usd,2026-12-01 00:50:44,Thomas Coper,po_ePfMs0ar3UcIhT,2026-12-02
+ch_KIcuvMXZ7pEnQa,charge,ch_KIcuvMXZ7pEnQa,159.91,4.94,154.97,usd,2026-12-01 03:46:06,  PAUL BARNETT ,po_ePfMs0ar3UcIhT,2026-12-02
+ch_SCrASojEOeq8qV,charge,ch_SCrASojEOeq8qV,81.31,2.66,78.65,usd,2026-12-01 04:38:47,Jose Moran,po_ePfMs0ar3UcIhT,2026-12-02
+ch_nigWKxw9t4WZTi,charge,ch_nigWKxw9t4WZTi,257.68,7.77,249.91,usd,1796130362,Jose Richardson,po_8xQXRhhWKTjH5b,2026-12-03
+re_W5lvvZl64nHh3E,refund,ch_lScqhjGkXfM1hn,-74.22,0.00,-74.22,usd,2026-12-01 22:49:01,Dalle Walters,po_8xQXRhhWKTjH5b,2026-12-03
+re_R2c6VOV5dPHi19,refund,ch_uzUR3t0TJzJegt,-40.66,0.00,-40.66,usd,2026-12-03 00:50:27,Margaret Foley,po_7lEmYb1XnQnFfn,2026-12-04
+re_VZOceZjVdj5VOx,refund,ch_4ADTeWzqs8BTS1,-51.13,0.00,-51.13,usd,2026-12-04 23:19:56,Ashley O. Clay,po_pDwCkXJ2iz8UC9,2026-12-06
+ch_jMy86MhHmWqLT3,charge,ch_jMy86MhHmWqLT3,236.18,7.15,229.03,usd,2026-11-08 10:59:12,  EDWIN BURNS ,po_956K7qnYZjYqfa,2026-11-10
+ch_Qxqi2wRCGmkuQH,charge,ch_Qxqi2wRCGmkuQH,132.52,4.14,128.38,usd,2026-11-26 21:28:01,Benjjamin Hamilton,po_0RDLBwVzyFw3id,2026-11-28

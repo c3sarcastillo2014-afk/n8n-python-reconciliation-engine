@@ -1,0 +1,8 @@
+.env
+.venv
+data
+out
+tests
+generator
+evaluation
+.git

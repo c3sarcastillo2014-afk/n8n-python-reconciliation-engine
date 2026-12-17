@@ -1,0 +1,51 @@
+{
+  "seed": 7,
+  "month": "2026-11",
+  "company": "Sunset Trail Outfitters (fictional)",
+  "orders": 356,
+  "charges_and_refunds": 363,
+  "payouts": 33,
+  "issues_total": 26,
+  "issues": {
+    "order_without_charge": [
+      "#1192",
+      "#1056",
+      "#1044",
+      "#1049",
+      "#1323"
+    ],
+    "amount_mismatch": [
+      "#1079",
+      "#1200",
+      "#1025",
+      "#1257",
+      "#1321"
+    ],
+    "charge_without_order": [
+      "ch_lSF9aJmtFGi1w5",
+      "ch_HZXNPluu1Ws9dd",
+      "ch_wy1HNBC7rGDijF",
+      "ch_z41R8I0FgCSuX0"
+    ],
+    "duplicate_charge": [
+      "ch_ewD6IenUI171g6|ch_pBhj9OsYZ0nawI",
+      "ch_EH2ewQHEqnPv63|ch_L17Kd2koiFKCDi",
+      "ch_kHFwmzmho2F3a6|ch_rFgweF7Vwr5d01",
+      "ch_MnGv6BvFQ0MFPm|ch_QQn9twWwHnWITK"
+    ],
+    "refund_without_order": [
+      "re_yZn7gIBkzW18n6",
+      "re_VLq486uYQ0XCyX",
+      "re_6FHCzQgQ5VHvgf"
+    ],
+    "payout_missing_in_bank": [
+      "po_Gc8VF3bGeYqeRj",
+      "po_rn7CptHFtVsZGg",
+      "po_lG4sBvdrCjsKzh"
+    ],
+    "anomalous_sales_day": [
+      "2026-11-12",
+      "2026-11-26"
+    ]
+  }
+}

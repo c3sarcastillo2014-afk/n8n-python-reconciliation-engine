@@ -1,0 +1,360 @@
+Name,Created at,Billing Name,Email,Financial Status,Total,Currency
+#1003,11/01/2026 19:28,  ashley graves ,ashley.graves@example.com,paid,180.42,usd
+#1103,2026-11-11 08:44:21 -0600,John Hill,john.hill@example.com,paid,105.68,USD
+#1026,2026-11-03T10:42:52,Susan Hernandez,susan.hernandez@example.com,paid,$176.88,USD
+#1355,11/30/2026 07:06,Jose Richardson,jose.richardson@example.com,paid,$257.68,US$
+#1325,2026-11-27T11:30:01,Robert Sherman,robert.sherman@example.com,paid,$192.08,usd
+#1173,2026-11-16 21:53:11 -0600,Benjamin Maxwell,benjamin.maxwell@example.com,paid,114.88,usd
+#1223,2026-11-20T11:44:41,Claire Mccullough,claire.mccullough@example.com,paid,186.68,USD
+#1223,2026-11-20T11:44:41,Claire Mccullough,claire.mccullough@example.com,paid,186.68,USD
+#1226,"Nov 20, 2026 01:13 PM",Scott White,scott.white@example.com,paid,26.33,usd
+#1246,"Nov 22, 2026 05:10 PM",Julia Torres,julia.torres@example.com,paid,$184.75,usd
+#1346,2026-11-30T21:45:13,Paul Barnett,paul.barnett@example.com,paid,159.91,usd
+#1300,2026-11-26T07:01:39,  benjamin barnett ,benjamin.barnett@example.com,paid,183.19,USD
+#1097,2026-11-10T14:50:38,Daniel Baker,daniel.baker@example.com,paid,20.53,USD
+#1234,"Nov 21, 2026 09:36 AM",Tamara Clark,tamara.clark@example.com,paid,59.23,US$
+#1333,2026-11-28T21:30:43,Donald Williams,donald.williams@example.com,paid,$53.07,US$
+#1309,11/26/2026 09:50,  austin brown ,austin.brown@example.com,paid,$192.89,usd
+#1100,2026-11-10T07:26:45,Larry Torres,larry.torres@example.com,paid,31.38,US$
+#1128,2026-11-12T17:55:20,Diana Turner,diana.turner@example.com,paid,105.57,USD
+#1345,"Nov 30, 2026 02:19 PM",Christina Hernandez,christina.hernandez@example.com,paid,USD 181.99,usd
+#1118,2026-11-12T18:47:57,Benjamin Maxwell,benjamin.maxwell@example.com,paid,$25.33,US$
+#1316,11/26/2026 07:23,Benjamin Hamilton,benjamin.hamilton@example.com,paid,$208.34,USD
+#1050,11/05/2026 14:46,Kevin Hall,kevin.hall@example.com,voided,$73.84,USD
+#1043,"Nov 04, 2026 07:52 AM",Ricardo Griffin,ricardo.griffin@example.com,paid,$38.59,USD
+#1170,2026-11-15 16:37:15 -0600,Anthony Ramirez,anthony.ramirez@example.com,paid,112.19,US$
+#1041,2026-11-04 11:02:52 -0600,Matthew Collier,matthew.collier@example.com,paid,195.59,usd
+#1203,11/18/2026 21:38,Robert Cain,robert.cain@example.com,paid,78.14,usd
+#1013,11/02/2026 08:57,  jordan barnes ,jordan.barnes@example.com,paid,$83.45,usd
+#1291,"Nov 26, 2026 12:39 PM",  dylan king ,dylan.king@example.com,paid,$179.77,USD
+#1174,2026-11-16 09:08:22 -0600,  john andrews ,john.andrews@example.com,paid,$106.41,US$
+#1023,"Nov 03, 2026 12:17 PM",Lori Hicks,lori.hicks@example.com,paid,USD 258.67,US$
+#1287,2026-11-26 07:42:00 -0600,James Harris,james.harris@example.com,paid,248.33,USD
+#1153,"Nov 14, 2026 04:26 PM",Gary Wilson,gary.wilson@example.com,paid,198.37,US$
+#1258,2026-11-23 19:00:47 -0600,Jesse Gillespie,jesse.gillespie@example.com,paid,237.74,USD
+#1066,11/07/2026 10:59,Edwin Burns,edwin.burns@example.com,paid,$236.18,US$
+#1183,2026-11-16T22:13:37,Nathaniel Rivera,nathaniel.rivera@example.com,paid,USD 167.04,USD
+#1172,11/15/2026 07:39,Jason Martin,jason.martin@example.com,paid,$74.93,USD
+#1283,11/26/2026 22:27,Stephanie Vaughn,stephanie.vaughn@example.com,paid,USD 177.54,USD
+#1253,11/23/2026 16:46,Daniel Moore,daniel.moore@example.com,paid,84.26,usd
+#1024,2026-11-03T08:00:01,Theresa Williams,theresa.williams@example.com,paid,151.35,usd
+#1229,2026-11-21T20:16:01,Rita Ramos,rita.ramos@example.com,pending,80.12,US$
+#1138,2026-11-12 13:20:04 -0600,Alexandra Fleming,alexandra.fleming@example.com,paid,78.90,USD
+#1354,2026-11-30 11:20:38 -0600,Jennifer Williams,jennifer.williams@example.com,paid,$101.47,US$
+#1210,"Nov 19, 2026 08:47 PM",Jason Martin,jason.martin@example.com,paid,$37.48,USD
+#1115,2026-11-12 20:56:07 -0600,Lisa Mercer,lisa.mercer@example.com,paid,109.99,US$
+#1019,2026-11-02T17:35:26,Gary Ingram,gary.ingram@example.com,paid,168.45,usd
+#1158,11/14/2026 12:08,Jesse Hurst,jesse.hurst@example.com,paid,$151.47,USD
+#1348,2026-11-30 18:49:04 -0600,  thomas cooper ,thomas.cooper@example.com,paid,$114.36,usd
+#1085,2026-11-09 18:08:43 -0600,  rachel deleon ,rachel.deleon@example.com,paid,146.07,usd
+#1241,2026-11-22T18:06:25,Alexandra Fleming,alexandra.fleming@example.com,paid,USD 233.83,US$
+#1232,11/21/2026 07:27,Stephanie Allison,stephanie.allison@example.com,paid,$101.92,USD
+#1021,2026-11-02T12:16:03,Jordan Barnes,jordan.barnes@example.com,paid,66.83,usd
+#1285,"Nov 26, 2026 08:05 AM",Justin Walls,justin.walls@example.com,paid,207.74,usd
+#1191,2026-11-17T09:28:14,David Ramos,david.ramos@example.com,paid,166.92,USD
+#1323,11/27/2026 07:27,Perry Nguyen,perry.nguyen@example.com,paid,$183.47,US$
+#1239,"Nov 22, 2026 02:31 PM",William Lee,william.lee@example.com,paid,$245.17,US$
+#1247,2026-11-22 15:37:14 -0600,Dale Walters,dale.walters@example.com,paid,$98.84,USD
+#1054,2026-11-06 11:00:30 -0600,Ashley Clay,ashley.clay@example.com,paid,135.56,usd
+#1250,2026-11-23T18:10:15,Johnny Reed,johnny.reed@example.com,paid,USD 249.30,usd
+#1264,2026-11-24T20:33:43,Brent Harris,brent.harris@example.com,paid,234.47,USD
+#1017,11/02/2026 07:40,Shelly Griffith,shelly.griffith@example.com,paid,38.27,USD
+#1213,11/19/2026 15:40,Andrew Murray,andrew.murray@example.com,paid,183.95,usd
+#1257,2026-11-23T16:29:01,Debbie Torres,debbie.torres@example.com,paid,$80.25,USD
+#1192,2026-11-17 08:18:52 -0600,Laura Hale,laura.hale@example.com,paid,USD 93.04,USD
+#1104,2026-11-11 19:12:00 -0600,William Schwartz,william.schwartz@example.com,paid,196.87,USD
+#1274,2026-11-25 18:37:16 -0600,Summer Finley,summer.finley@example.com,paid,72.31,USD
+#1281,2026-11-26T20:43:11,Mario Hernandez,mario.hernandez@example.com,paid,$18.65,US$
+#1180,11/16/2026 12:43,Mary Wilson,mary.wilson@example.com,paid,33.85,USD
+#1185,11/16/2026 19:10,Michael Underwood,michael.underwood@example.com,paid,$182.48,USD
+#1329,11/28/2026 15:58,Susan Newman,susan.newman@example.com,paid,USD 20.76,usd
+#1056,2026-11-06 16:29:29 -0600,Jason Martin,jason.martin@example.com,paid,203.66,USD
+#1318,11/27/2026 17:01,Jennifer Day,jennifer.day@example.com,paid,USD 138.46,USD
+#1059,2026-11-06T21:17:24,James Harris,james.harris@example.com,paid,239.81,USD
+#1051,11/06/2026 21:31,Troy Reyes,troy.reyes@example.com,paid,USD 36.57,usd
+#1304,2026-11-26T13:18:27,Holly Mcdowell,holly.mcdowell@example.com,pending,120.22,USD
+#1018,11/02/2026 14:04,  michelle horton ,michelle.horton@example.com,paid,127.81,US$
+#1261,2026-11-24 15:40:44 -0600,Stephanie Allison,stephanie.allison@example.com,paid,234.53,US$
+#1055,2026-11-06T10:44:13,Nancy Yates,nancy.yates@example.com,paid,88.39,USD
+#1225,2026-11-20 09:56:55 -0600,Michael Martinez,michael.martinez@example.com,paid,43.92,US$
+#1032,2026-11-04T16:02:29,Daniel Martin,daniel.martin@example.com,paid,56.12,usd
+#1237,2026-11-21 12:31:37 -0600,  sue west ,sue.west@example.com,paid,USD 249.64,US$
+#1048,2026-11-05T09:42:33,Claire Hunt,claire.hunt@example.com,paid,$198.47,USD
+#1109,11/12/2026 08:13,Debbie Torres,debbie.torres@example.com,paid,USD 118.52,USD
+#1151,2026-11-14 11:40:34 -0600,Dylan King,dylan.king@example.com,paid,$176.04,USD
+#1078,2026-11-08T19:07:10,Alexandra Smith,alexandra.smith@example.com,paid,36.19,USD
+#1008,2026-11-01 20:32:25 -0600,Philip Ross,philip.ross@example.com,paid,119.95,US$
+#1337,"Nov 29, 2026 05:55 PM",Samantha Scott,samantha.scott@example.com,paid,USD 219.17,US$
+#1293,2026-11-26T21:42:56,Jillian King,jillian.king@example.com,paid,152.33,US$
+#1342,2026-11-29T11:51:56,Chad Davis,chad.davis@example.com,paid,$84.27,US$
+#1040,2026-11-04T19:48:20,Tammy Martinez,tammy.martinez@example.com,paid,USD 54.17,US$
+#1334,2026-11-28T10:23:41,Paul King,paul.king@example.com,paid,$170.39,USD
+#1123,2026-11-12 17:59:17 -0600,John Smith,john.smith@example.com,paid,$18.91,usd
+#1243,"Nov 22, 2026 04:16 PM",Jonathon Schwartz,jonathon.schwartz@example.com,paid,59.41,USD
+#1308,2026-11-26T17:12:20,Ryan Wiggins,ryan.wiggins@example.com,paid,USD 48.87,USD
+#1169,11/15/2026 21:35,Brianna Baker,brianna.baker@example.com,paid,175.06,US$
+#1131,2026-11-12T17:10:27,Daniel Castro,daniel.castro@example.com,paid,$257.05,USD
+#1154,"Nov 14, 2026 06:26 PM",Lori Hicks,lori.hicks@example.com,paid,USD 227.15,US$
+#1238,2026-11-22 15:36:10 -0600,Elizabeth Buckley,elizabeth.buckley@example.com,paid,215.29,usd
+#1036,"Nov 04, 2026 03:32 PM",Monica Lambert,monica.lambert@example.com,paid,78.06,usd
+#1142,"Nov 13, 2026 04:14 PM",Caleb Galloway,caleb.galloway@example.com,paid,USD 63.88,usd
+#1249,2026-11-23 11:46:09 -0600,Gary Martin,gary.martin@example.com,paid,$193.00,USD
+#1260,11/23/2026 14:43,Lori Donaldson,lori.donaldson@example.com,paid,USD 127.84,US$
+#1001,2026-11-01T22:32:15,  dawn jones ,dawn.jones@example.com,paid,241.31,usd
+#1301,2026-11-26T17:51:06,Jeffrey Perez,jeffrey.perez@example.com,paid,$135.29,USD
+#1167,2026-11-15 10:09:15 -0600,Erin Patterson,erin.patterson@example.com,paid,27.95,US$
+#1220,11/20/2026 19:39,Joseph Wright,joseph.wright@example.com,paid,$154.78,USD
+#1071,2026-11-08T20:32:20,  chad yang ,chad.yang@example.com,paid,205.11,US$
+#1094,"Nov 10, 2026 04:08 PM",Leslie Larsen,leslie.larsen@example.com,paid,145.84,USD
+#1044,"Nov 05, 2026 11:40 AM",Daniel Castro,daniel.castro@example.com,paid,109.14,USD
+#1176,11/16/2026 11:05,Tina Sandoval,tina.sandoval@example.com,paid,206.19,US$
+#1077,2026-11-08 15:25:41 -0600,James Davis,james.davis@example.com,paid,90.80,USD
+#1136,2026-11-12 15:23:16 -0600,Shelly Griffith,shelly.griffith@example.com,paid,USD 66.20,usd
+#1271,2026-11-25T10:46:39,Rachel Roberts,rachel.roberts@example.com,paid,172.29,USD
+#1349,"Nov 30, 2026 03:56 PM",Joshua Perry,joshua.perry@example.com,paid,$133.33,usd
+#1297,2026-11-26 17:29:44 -0600,Craig Cox,craig.cox@example.com,paid,179.00,US$
+#1002,11/01/2026 13:53,Michael Dunn,michael.dunn@example.com,paid,118.83,USD
+#1263,"Nov 24, 2026 08:30 PM",Nancy Edwards,nancy.edwards@example.com,paid,USD 168.42,US$
+#1228,11/20/2026 11:06,Jose Richardson,jose.richardson@example.com,paid,89.26,USD
+#1351,2026-11-30T16:23:36,  jason mccann ,jason.mccann@example.com,paid,115.40,USD
+#1206,2026-11-18 13:09:26 -0600,Monica Lambert,monica.lambert@example.com,paid,143.42,USD
+#1199,11/18/2026 22:10,Samantha Scott,samantha.scott@example.com,paid,244.66,usd
+#1004,11/01/2026 20:04,Shelia Dunn,shelia.dunn@example.com,paid,207.71,US$
+#1201,"Nov 18, 2026 11:55 AM",Michele Roberts,michele.roberts@example.com,paid,USD 115.27,USD
+#1061,2026-11-06T15:23:08,Jenny Jackson,jenny.jackson@example.com,paid,USD 232.62,usd
+#1033,11/04/2026 21:00,Rebecca Davies,rebecca.davies@example.com,paid,250.75,USD
+#1352,11/30/2026 11:15,Robert Cain,robert.cain@example.com,paid,$108.52,USD
+#1310,2026-11-26 19:34:36 -0600,Caleb Galloway,caleb.galloway@example.com,paid,114.43,USD
+#1276,2026-11-25T12:08:59,Deborah Hubbard,deborah.hubbard@example.com,paid,$213.92,USD
+#1073,11/08/2026 13:46,Caleb Galloway,caleb.galloway@example.com,paid,USD 243.90,USD
+#1353,11/30/2026 10:23,Sherry Johnson,sherry.johnson@example.com,paid,$208.54,usd
+#1335,2026-11-29T22:24:49,Michelle Robinson,michelle.robinson@example.com,paid,246.67,USD
+#1256,"Nov 23, 2026 08:44 PM",Jonathon Schwartz,jonathon.schwartz@example.com,paid,255.37,usd
+#1255,2026-11-23 19:29:02 -0600,Edwin Burns,edwin.burns@example.com,paid,$114.56,USD
+#1218,"Nov 19, 2026 10:30 PM",Tara Santos,tara.santos@example.com,paid,USD 225.52,USD
+#1165,"Nov 15, 2026 01:53 PM",Brent Harris,brent.harris@example.com,paid,154.83,USD
+#1089,2026-11-09T22:00:04,Jasmine Fields,jasmine.fields@example.com,paid,243.12,usd
+#1196,2026-11-18T08:01:03,Matthew Baker,matthew.baker@example.com,paid,USD 155.24,USD
+#1052,2026-11-06 16:49:02 -0600,Matthew Williams,matthew.williams@example.com,paid,36.75,USD
+#1046,11/05/2026 14:31,Matthew Baker,matthew.baker@example.com,paid,$128.58,USD
+#1194,11/17/2026 16:39,Susan Hernandez,susan.hernandez@example.com,paid,119.08,US$
+#1215,2026-11-19T07:10:16,Tyler Lopez,tyler.lopez@example.com,paid,$221.70,USD
+#1039,11/04/2026 14:05,Jessica Hayes,jessica.hayes@example.com,paid,USD 177.13,USD
+#1341,11/29/2026 20:10,Claire Mccullough,claire.mccullough@example.com,paid,87.82,US$
+#1236,11/21/2026 08:00,Michael Smith,michael.smith@example.com,paid,$41.16,USD
+#1106,"Nov 11, 2026 01:14 PM",Mary Wilson,mary.wilson@example.com,paid,$82.14,US$
+#1058,"Nov 06, 2026 09:04 PM",Paul Walker,paul.walker@example.com,paid,252.28,USD
+#1160,2026-11-14T12:09:22,Elizabeth Buckley,elizabeth.buckley@example.com,paid,57.16,USD
+#1134,2026-11-12 20:29:39 -0600,Tyler Lopez,tyler.lopez@example.com,paid,199.01,usd
+#1082,11/09/2026 18:16,Jesus Washington,jesus.washington@example.com,paid,232.71,USD
+#1035,2026-11-04 12:00:21 -0600,Troy Reyes,troy.reyes@example.com,paid,USD 38.30,US$
+#1284,"Nov 26, 2026 06:09 PM",Shelia Dunn,shelia.dunn@example.com,paid,$224.78,US$
+#1162,2026-11-14T13:19:08,Brian Anderson,brian.anderson@example.com,paid,USD 254.08,USD
+#1047,2026-11-05T09:47:59,Rachel Deleon,rachel.deleon@example.com,paid,$235.28,USD
+#1265,11/24/2026 17:49,Michael Patterson,michael.patterson@example.com,paid,USD 219.31,US$
+#1262,2026-11-24 14:50:25 -0600,Deborah Kaiser,deborah.kaiser@example.com,paid,$78.51,US$
+#1007,2026-11-01 22:10:42 -0600,Troy Davenport,troy.davenport@example.com,paid,57.07,USD
+#1130,11/12/2026 14:26,Scott White,scott.white@example.com,paid,USD 134.57,US$
+#1060,"Nov 06, 2026 01:04 PM",Dylan King,dylan.king@example.com,paid,52.30,USD
+#1193,2026-11-17T17:46:00,Scott White,scott.white@example.com,paid,71.64,US$
+#1198,2026-11-18 20:37:19 -0600,  andre stevens ,andre.stevens@example.com,paid,67.41,USD
+#1159,2026-11-14T19:05:36,Eric Griffin,eric.griffin@example.com,paid,$196.41,usd
+#1336,2026-11-29 17:18:17 -0600,Ashley Clay,ashley.clay@example.com,paid,168.49,usd
+#1145,11/13/2026 07:06,Rita Ramos,rita.ramos@example.com,paid,70.67,USD
+#1005,"Nov 01, 2026 11:45 AM",Susan Bush,susan.bush@example.com,paid,52.60,usd
+#1270,"Nov 25, 2026 01:43 PM",Jasmine Fields,jasmine.fields@example.com,paid,USD 142.34,USD
+#1090,2026-11-09T21:28:15,Summer Finley,summer.finley@example.com,paid,72.16,US$
+#1340,2026-11-29T16:44:00,Joshua Perry,joshua.perry@example.com,paid,81.66,USD
+#1208,2026-11-19T09:19:40,Matthew Fisher,matthew.fisher@example.com,paid,$258.56,usd
+#1306,2026-11-26 22:25:21 -0600,Rachel Deleon,rachel.deleon@example.com,paid,256.20,USD
+#1029,2026-11-03T18:03:53,Jason Perkins,jason.perkins@example.com,paid,21.45,usd
+#1124,2026-11-12T09:01:52,Thomas Cooper,thomas.cooper@example.com,paid,43.96,US$
+#1179,11/16/2026 10:12,Michael Smith,michael.smith@example.com,paid,$87.67,US$
+#1042,2026-11-04 11:58:33 -0600,Theresa Williams,theresa.williams@example.com,paid,155.57,US$
+#1112,2026-11-12 17:12:11 -0600,James Wagner,james.wagner@example.com,paid,25.72,USD
+#1230,"Nov 21, 2026 04:03 PM",Robert Warren,robert.warren@example.com,paid,USD 238.30,US$
+#1338,11/29/2026 16:37,Gary Martin,gary.martin@example.com,paid,109.16,US$
+#1068,2026-11-07 09:23:59 -0600,  matthew collier ,matthew.collier@example.com,pending,200.87,US$
+#1101,11/11/2026 22:56,John Hill,john.hill@example.com,paid,$37.62,USD
+#1331,2026-11-28T16:46:38,Nathan Long,nathan.long@example.com,paid,249.76,USD
+#1200,2026-11-18 14:45:09 -0600,Brandy Strong,brandy.strong@example.com,paid,41.18,USD
+#1204,2026-11-18 07:02:03 -0600,Jacob Boyle,jacob.boyle@example.com,paid,116.25,usd
+#1254,2026-11-23T10:40:58,Roger Serrano,roger.serrano@example.com,paid,85.95,USD
+#1296,2026-11-26T14:31:10,Tara Santos,tara.santos@example.com,paid,USD 56.81,USD
+#1295,2026-11-26 08:30:29 -0600,Andrew Rivera,andrew.rivera@example.com,paid,187.50,US$
+#1156,"Nov 14, 2026 01:00 PM",Deborah Kaiser,deborah.kaiser@example.com,paid,USD 120.55,usd
+#1083,2026-11-09T20:24:26,James Harris,james.harris@example.com,paid,109.20,USD
+#1075,2026-11-08T16:31:03,Nicole Cain,nicole.cain@example.com,paid,USD 59.32,USD
+#1161,"Nov 14, 2026 12:59 PM",Summer Finley,summer.finley@example.com,paid,USD 110.86,usd
+#1330,"Nov 28, 2026 07:56 AM",Marvin Owen,marvin.owen@example.com,paid,$112.13,USD
+#1127,"Nov 12, 2026 04:52 PM",Nathaniel Blanchard,nathaniel.blanchard@example.com,paid,$164.96,USD
+#1140,11/12/2026 10:41,  aaron christensen ,aaron.christensen@example.com,paid,42.76,US$
+#1197,11/18/2026 16:06,Rachel Roberts,rachel.roberts@example.com,paid,147.26,USD
+#1038,2026-11-04T08:25:01,Ryan Wiggins,ryan.wiggins@example.com,paid,91.63,US$
+#1212,2026-11-19T08:07:21,Nathaniel Rivera,nathaniel.rivera@example.com,paid,190.23,USD
+#1356,2026-11-30 22:37:36 -0600,Jose Moran,jose.moran@example.com,paid,$81.31,USD
+#1259,2026-11-23T20:44:36,John Hill,john.hill@example.com,paid,$222.73,USD
+#1012,2026-11-02 14:56:06 -0600,Stephanie Vaughn,stephanie.vaughn@example.com,paid,$82.27,usd
+#1184,"Nov 16, 2026 02:20 PM",  aaron christensen ,aaron.christensen@example.com,paid,66.14,usd
+#1139,"Nov 12, 2026 02:32 PM",Lori Green,lori.green@example.com,paid,$175.21,US$
+#1025,2026-11-03 13:32:30 -0600,Zachary Morgan,zachary.morgan@example.com,paid,244.18,USD
+#1155,"Nov 14, 2026 06:41 PM",Jasmine Fields,jasmine.fields@example.com,paid,194.18,USD
+#1175,11/16/2026 21:32,Shannon Adams,shannon.adams@example.com,paid,27.84,usd
+#1326,"Nov 27, 2026 02:28 PM",Steven Wilson,steven.wilson@example.com,paid,$241.32,USD
+#1011,2026-11-02 16:32:04 -0600,Sarah Murphy,sarah.murphy@example.com,paid,256.39,US$
+#1149,2026-11-13 16:04:13 -0600,Susan Newman,susan.newman@example.com,paid,USD 210.46,USD
+#1120,"Nov 12, 2026 08:29 AM",Ashley Clay,ashley.clay@example.com,paid,80.20,USD
+#1057,2026-11-06 13:19:05 -0600,Benjamin Maxwell,benjamin.maxwell@example.com,paid,$22.24,USD
+#1168,2026-11-15T08:42:53,John Baker,john.baker@example.com,paid,46.49,USD
+#1150,11/13/2026 22:04,Alisha Peck,alisha.peck@example.com,paid,210.59,USD
+#1157,2026-11-14 09:25:36 -0600,Rebecca Davies,rebecca.davies@example.com,paid,$129.54,US$
+#1091,11/09/2026 11:33,Summer Finley,summer.finley@example.com,paid,USD 245.84,US$
+#1020,"Nov 02, 2026 08:33 AM",James Davis,james.davis@example.com,paid,245.03,US$
+#1242,"Nov 22, 2026 09:27 AM",Jacob Boyle,jacob.boyle@example.com,paid,108.01,USD
+#1186,11/17/2026 12:50,Courtney Meza,courtney.meza@example.com,paid,$45.85,USD
+#1332,11/28/2026 22:38,Jerry Johnson,jerry.johnson@example.com,paid,USD 106.95,USD
+#1064,2026-11-07 11:26:22 -0600,Jimmy Wright,jimmy.wright@example.com,paid,94.49,usd
+#1319,2026-11-27T08:52:07,John Hill,john.hill@example.com,paid,$157.23,USD
+#1070,11/07/2026 16:40,Emily Schwartz,emily.schwartz@example.com,paid,$78.34,usd
+#1102,"Nov 11, 2026 02:42 PM",Eric Griffin,eric.griffin@example.com,paid,$72.88,usd
+#1144,11/13/2026 12:28,Shelly Griffith,shelly.griffith@example.com,voided,$205.55,USD
+#1266,2026-11-24T10:02:16,Daniel Jones,daniel.jones@example.com,paid,56.92,usd
+#1182,2026-11-16 15:57:52 -0600,Gwendolyn Haas,gwendolyn.haas@example.com,paid,USD 52.74,USD
+#1288,2026-11-26T16:16:38,Alisha Peck,alisha.peck@example.com,paid,157.99,USD
+#1244,2026-11-22T14:29:08,Scott White,scott.white@example.com,paid,USD 102.33,US$
+#1277,11/25/2026 13:30,Patricia Burton,patricia.burton@example.com,paid,USD 215.14,US$
+#1076,11/08/2026 20:21,John Smith,john.smith@example.com,paid,79.89,USD
+#1181,2026-11-16 18:39:48 -0600,Laura Hale,laura.hale@example.com,paid,USD 56.42,usd
+#1147,"Nov 13, 2026 03:02 PM",  jose richardson ,jose.richardson@example.com,paid,215.17,USD
+#1307,11/26/2026 18:13,Robert Cain,robert.cain@example.com,paid,USD 209.65,usd
+#1034,2026-11-04 17:15:02 -0600,Amy Brown,amy.brown@example.com,paid,USD 70.72,USD
+#1292,2026-11-26T16:12:31,Jose Moran,jose.moran@example.com,paid,$146.45,USD
+#1108,2026-11-11T14:31:26,Johnathan Carter,johnathan.carter@example.com,paid,$247.60,US$
+#1086,11/09/2026 13:05,Yolanda Lawrence,yolanda.lawrence@example.com,paid,$111.06,USD
+#1267,2026-11-24 13:33:22 -0600,Alisha Peck,alisha.peck@example.com,paid,USD 223.01,USD
+#1121,2026-11-12 09:57:38 -0600,Philip Ross,philip.ross@example.com,paid,$105.84,USD
+#1202,"Nov 18, 2026 03:00 PM",Rita Ramos,rita.ramos@example.com,paid,USD 161.92,USD
+#1347,11/30/2026 07:50,Diana Turner,diana.turner@example.com,paid,148.82,USD
+#1045,11/05/2026 21:35,  lori hicks ,lori.hicks@example.com,paid,169.55,USD
+#1312,11/26/2026 22:38,Christopher Guerrero,christopher.guerrero@example.com,voided,$208.94,US$
+#1163,2026-11-15T17:03:38,Tyrone Craig,tyrone.craig@example.com,paid,38.88,US$
+#1344,11/29/2026 22:51,Monica Lambert,monica.lambert@example.com,paid,208.62,USD
+#1315,"Nov 26, 2026 12:55 PM",John Hill,john.hill@example.com,paid,USD 205.44,usd
+#1107,"Nov 11, 2026 04:06 PM",Tammy Martinez,tammy.martinez@example.com,paid,$165.64,US$
+#1055,2026-11-06T10:44:13,Nancy Yates,nancy.yates@example.com,paid,88.39,USD
+#1317,11/27/2026 15:55,Daniel Martin,daniel.martin@example.com,paid,120.07,USD
+#1321,"Nov 27, 2026 11:30 AM",Maria Martin,maria.martin@example.com,paid,USD 150.81,USD
+#1187,2026-11-17T08:40:54,Leslie Hill,leslie.hill@example.com,paid,251.81,USD
+#1286,11/26/2026 11:33,Matthew Nelson,matthew.nelson@example.com,paid,$171.23,usd
+#1132,2026-11-12T15:39:05,Lisa Mercer,lisa.mercer@example.com,paid,41.33,usd
+#1006,2026-11-01 11:29:14 -0600,  katie jensen ,katie.jensen@example.com,paid,114.38,US$
+#1129,11/12/2026 09:32,  jasmine fields ,jasmine.fields@example.com,paid,200.20,USD
+#1063,"Nov 07, 2026 07:31 AM",Brandy Strong,brandy.strong@example.com,paid,$116.11,usd
+#1069,2026-11-07T08:17:06,  jesse hurst ,jesse.hurst@example.com,paid,$219.99,USD
+#1080,"Nov 09, 2026 09:27 PM",Erin Patterson,erin.patterson@example.com,paid,USD 77.07,US$
+#1195,2026-11-17 18:57:03 -0600,James Flores,james.flores@example.com,paid,136.19,USD
+#1282,"Nov 26, 2026 03:22 PM",Benjamin Casey,benjamin.casey@example.com,paid,95.52,USD
+#1092,"Nov 09, 2026 09:05 PM",Shannon Adams,shannon.adams@example.com,paid,USD 18.33,usd
+#1217,2026-11-19T19:21:38,James Davis,james.davis@example.com,paid,109.83,US$
+#1294,"Nov 26, 2026 03:26 PM",Benjamin Hamilton,benjamin.hamilton@example.com,paid,USD 132.52,US$
+#1031,11/04/2026 19:55,Teresa Payne,teresa.payne@example.com,paid,USD 162.90,usd
+#1143,2026-11-13 13:59:04 -0600,Alison Allen,alison.allen@example.com,paid,$142.07,US$
+#1146,"Nov 13, 2026 06:21 PM",Brian Anderson,brian.anderson@example.com,paid,$67.36,US$
+#1111,11/12/2026 17:46,Marvin Owen,marvin.owen@example.com,paid,USD 243.45,usd
+#1135,2026-11-12T10:49:53,Aaron Hernandez,aaron.hernandez@example.com,paid,$89.10,USD
+#1087,"Nov 09, 2026 09:27 PM",Stephanie Diaz,stephanie.diaz@example.com,paid,$48.79,USD
+#1049,"Nov 05, 2026 10:16 PM",Jesus Alvarez,jesus.alvarez@example.com,paid,USD 222.76,USD
+#1171,2026-11-15 18:28:32 -0600,Julia Torres,julia.torres@example.com,paid,61.26,usd
+#1269,2026-11-24 18:33:21 -0600,Renee Casey,renee.casey@example.com,paid,$197.59,USD
+#1216,2026-11-19T13:10:47,Johnny Reed,johnny.reed@example.com,paid,64.45,US$
+#1298,2026-11-26 21:23:27 -0600,Mark Holmes,mark.holmes@example.com,paid,USD 259.99,USD
+#1096,11/10/2026 16:33,Erin Patterson,erin.patterson@example.com,paid,USD 111.92,usd
+#1299,11/26/2026 09:11,Leslie Hill,leslie.hill@example.com,paid,171.94,usd
+#1065,"Nov 07, 2026 05:00 PM",Philip Ross,philip.ross@example.com,paid,221.06,USD
+#1240,"Nov 22, 2026 09:31 AM",Daniel Castro,daniel.castro@example.com,paid,169.96,usd
+#1081,2026-11-09T12:21:35,Dylan King,dylan.king@example.com,paid,$95.27,USD
+#1126,11/12/2026 22:08,Craig Cox,craig.cox@example.com,paid,62.27,US$
+#1118,2026-11-12T18:47:57,Benjamin Maxwell,benjamin.maxwell@example.com,paid,$25.33,US$
+#1178,"Nov 16, 2026 11:01 AM",  claire hunt ,claire.hunt@example.com,paid,259.06,USD
+#1313,2026-11-26T19:39:09,James Diaz,james.diaz@example.com,paid,69.43,usd
+#1290,"Nov 26, 2026 11:13 AM",Donald Mills,donald.mills@example.com,paid,USD 209.59,US$
+#1079,11/08/2026 22:35,Michelle Robinson,michelle.robinson@example.com,paid,USD 237.31,US$
+#1222,2026-11-20 12:22:09 -0600,Alice Aguilar,alice.aguilar@example.com,paid,USD 25.47,usd
+#1305,"Nov 26, 2026 08:52 AM",William Schwartz,william.schwartz@example.com,paid,USD 103.95,usd
+#1062,"Nov 06, 2026 06:14 PM",Monique Johnson,monique.johnson@example.com,paid,113.37,US$
+#1084,11/09/2026 17:48,Kevin Murray,kevin.murray@example.com,paid,USD 85.16,USD
+#1322,11/27/2026 09:41,David Walker,david.walker@example.com,paid,234.78,US$
+#1137,2026-11-12 14:11:15 -0600,Tyler Lopez,tyler.lopez@example.com,paid,55.10,usd
+#1189,"Nov 17, 2026 07:47 PM",Alison Allen,alison.allen@example.com,paid,82.07,USD
+#1022,2026-11-03 16:33:48 -0600,Kevin Hall,kevin.hall@example.com,paid,$88.17,US$
+#1289,2026-11-26 14:11:49 -0600,Michelle Robinson,michelle.robinson@example.com,paid,101.84,US$
+#1016,2026-11-02T12:27:57,Ashley Graves,ashley.graves@example.com,paid,83.08,USD
+#1311,"Nov 26, 2026 10:00 AM",Chad Yang,chad.yang@example.com,paid,$216.91,US$
+#1235,11/21/2026 07:33,Tamara Clark,tamara.clark@example.com,paid,$202.45,US$
+#1164,2026-11-15 12:40:50 -0600,Mary Wilson,mary.wilson@example.com,paid,USD 168.29,US$
+#1303,2026-11-26 17:06:55 -0600,Susan Bush,susan.bush@example.com,paid,100.60,US$
+#1105,"Nov 11, 2026 09:13 AM",  monica lambert ,monica.lambert@example.com,paid,93.44,USD
+#1030,11/03/2026 15:27,Johnathan Carter,johnathan.carter@example.com,paid,38.45,USD
+#1233,"Nov 21, 2026 08:34 AM",Lori Reynolds,lori.reynolds@example.com,paid,190.88,USD
+#1224,"Nov 20, 2026 08:04 AM",Rebecca Davies,rebecca.davies@example.com,paid,66.23,USD
+#1279,11/25/2026 16:48,Dale Walters,dale.walters@example.com,paid,206.72,USD
+#1302,"Nov 26, 2026 11:02 AM",Charles Baker,charles.baker@example.com,paid,USD 169.32,usd
+#1095,"Nov 10, 2026 08:44 PM",Sarah Murphy,sarah.murphy@example.com,paid,$42.07,US$
+#1088,2026-11-09 20:45:48 -0600,Benjamin Maxwell,benjamin.maxwell@example.com,paid,USD 252.32,USD
+#1324,2026-11-27T10:54:05,Daniel Jones,daniel.jones@example.com,paid,228.43,USD
+#1028,11/03/2026 17:12,Benjamin Hamilton,benjamin.hamilton@example.com,paid,USD 115.94,USD
+#1320,2026-11-27 19:28:04 -0600,Samantha Scott,samantha.scott@example.com,paid,182.55,US$
+#1231,11/21/2026 22:54,Jennifer Williams,jennifer.williams@example.com,paid,$208.95,USD
+#1275,"Nov 25, 2026 07:33 PM",  jasmine fields ,jasmine.fields@example.com,paid,USD 129.83,USD
+#1113,2026-11-12 19:53:23 -0600,Elizabeth Gray,elizabeth.gray@example.com,paid,125.07,USD
+#1014,"Nov 02, 2026 11:52 AM",Dawn Jones,dawn.jones@example.com,paid,116.24,USD
+#1117,2026-11-12T22:12:23,John Sheppard,john.sheppard@example.com,paid,USD 64.71,US$
+#1328,11/28/2026 16:40,Kevin Murray,kevin.murray@example.com,paid,129.46,USD
+#1272,2026-11-25T15:17:24,Austin Brown,austin.brown@example.com,paid,$32.88,USD
+#1280,2026-11-26 14:17:45 -0600,Jimmy Wright,jimmy.wright@example.com,paid,184.36,US$
+#1327,"Nov 27, 2026 06:49 PM",Margaret Foley,margaret.foley@example.com,paid,194.59,US$
+#1067,"Nov 07, 2026 04:16 PM",Claire Hunt,claire.hunt@example.com,paid,$113.08,USD
+#1116,2026-11-12 16:52:51 -0600,Susan Hernandez,susan.hernandez@example.com,paid,USD 39.24,usd
+#1027,2026-11-03T19:32:19,Lori Reynolds,lori.reynolds@example.com,paid,$255.75,USD
+#1099,11/10/2026 14:30,Tyler Lopez,tyler.lopez@example.com,paid,$150.37,USD
+#1119,2026-11-12T20:15:51,  anthony sawyer ,anthony.sawyer@example.com,paid,27.84,US$
+#1214,11/19/2026 15:18,Daniel Jones,daniel.jones@example.com,paid,USD 38.67,usd
+#1141,2026-11-13T14:53:28,  christopher cole ,christopher.cole@example.com,paid,USD 27.77,US$
+#1211,2026-11-19 21:11:14 -0600,Daniel Castro,daniel.castro@example.com,paid,USD 81.27,usd
+#1037,11/04/2026 07:05,Brenda Smith,brenda.smith@example.com,paid,USD 52.82,USD
+#1072,2026-11-08 20:56:01 -0600,Austin Brown,austin.brown@example.com,paid,239.05,usd
+#1114,2026-11-12T10:00:05,Jenny Jackson,jenny.jackson@example.com,paid,37.54,USD
+#1278,2026-11-25 11:22:42 -0600,  maria martin ,maria.martin@example.com,paid,$131.28,USD
+#1339,"Nov 29, 2026 07:38 PM",Thomas Cooper,thomas.cooper@example.com,paid,USD 213.41,US$
+#1190,11/17/2026 18:36,Leslie Hill,leslie.hill@example.com,paid,98.06,USD
+#1219,2026-11-20T14:36:56,  larry torres ,larry.torres@example.com,pending,USD 208.99,USD
+#1152,11/14/2026 19:44,Denise Marsh,denise.marsh@example.com,paid,257.15,USD
+#1188,"Nov 17, 2026 09:35 PM",Daniel Castro,daniel.castro@example.com,paid,$78.99,US$
+#1166,11/15/2026 08:25,Deborah Kaiser,deborah.kaiser@example.com,paid,110.83,USD
+#1053,2026-11-06T11:21:16,Shelia Dunn,shelia.dunn@example.com,paid,$168.32,US$
+#1009,"Nov 01, 2026 06:20 PM",Susan Bush,susan.bush@example.com,paid,USD 22.71,USD
+#1350,2026-11-30T13:12:13,  erin patterson ,erin.patterson@example.com,paid,$40.31,USD
+#1343,2026-11-29T22:22:34,Stephanie Vaughn,stephanie.vaughn@example.com,paid,USD 148.68,USD
+#1248,11/22/2026 14:32,Gregory Hall,gregory.hall@example.com,paid,90.96,usd
+#1245,2026-11-22T17:33:09,  brandy strong ,brandy.strong@example.com,paid,178.23,USD
+#1205,"Nov 18, 2026 02:10 PM",Daniel Castro,daniel.castro@example.com,paid,20.99,US$
+#1133,2026-11-12T22:45:28,Zachary Williamson,zachary.williamson@example.com,paid,74.68,usd
+#1207,2026-11-19 20:52:39 -0600,Eric Moran,eric.moran@example.com,paid,141.08,usd
+#1209,"Nov 19, 2026 10:45 PM",Tara Santos,tara.santos@example.com,paid,USD 108.79,USD
+#1110,2026-11-12T08:11:25,Brandy Strong,brandy.strong@example.com,paid,235.36,USD
+#1314,"Nov 26, 2026 09:40 PM",Eric Moran,eric.moran@example.com,paid,$42.53,usd
+#1221,"Nov 20, 2026 12:09 PM",Jessica Bright,jessica.bright@example.com,paid,$45.08,USD
+#1010,2026-11-01T21:28:45,  lori hicks ,lori.hicks@example.com,paid,USD 111.01,usd
+#1015,2026-11-02 22:44:20 -0600,  brenda smith ,brenda.smith@example.com,paid,85.53,USD
+#1122,2026-11-12T17:39:02,Nathaniel Rivera,nathaniel.rivera@example.com,paid,USD 198.64,US$
+#1148,"Nov 13, 2026 05:26 PM",Alison Allen,alison.allen@example.com,paid,$62.81,USD
+#1074,11/08/2026 20:28,Michael Dunn,michael.dunn@example.com,paid,173.97,USD
+#1227,2026-11-20T09:52:48,Tamara Clark,tamara.clark@example.com,paid,133.46,usd
+#1251,"Nov 23, 2026 03:46 PM",Nathan Long,nathan.long@example.com,paid,USD 250.90,usd
+#1093,"Nov 10, 2026 02:36 PM",  gregory mccormick ,gregory.mccormick@example.com,paid,174.21,US$
+#1125,2026-11-12T21:49:24,Leslie Larsen,leslie.larsen@example.com,paid,USD 239.08,usd
+#1273,"Nov 25, 2026 09:26 AM",  john hill ,john.hill@example.com,paid,USD 170.11,USD
+#1098,2026-11-10 16:29:17 -0600,Jerry Johnson,jerry.johnson@example.com,paid,173.99,US$
+#1252,2026-11-23T10:12:24,Nathaniel Blanchard,nathaniel.blanchard@example.com,paid,$256.09,USD
+#1177,"Nov 16, 2026 09:03 AM",Theresa Williams,theresa.williams@example.com,paid,234.56,USD
+#1268,2026-11-24 21:34:13 -0600,Katie Williams,katie.williams@example.com,paid,USD 141.95,USD
