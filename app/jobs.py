@@ -121,21 +121,25 @@ class Worker:
         url = job and job.get("resume_url")
         if not url:
             return
-        envelope, headers = signed_envelope(self.secret, body)
-        if tamper == "bad_signature":  # test hook: a forged callback
-            envelope["signature"] = headers["X-Recon-Signature"] = "0" * 64
-        elif tamper == "expired":  # test hook: correctly signed but 10 minutes old
-            envelope, headers = signed_envelope(self.secret, body, timestamp=int(time.time()) - 600)
         status = "not_sent"
-        for attempt in range(4):
+        # n8n only accepts the call once its Wait node is reached. A form run can need a few
+        # seconds before that (the form page round-trip), so retry any non-2xx for about a minute.
+        delays = [1, 2, 4, 8, 15, 30]
+        for attempt in range(len(delays) + 1):
+            envelope, headers = signed_envelope(self.secret, body)
+            if tamper == "bad_signature":  # test hook: a forged callback
+                envelope["signature"] = headers["X-Recon-Signature"] = "0" * 64
+            elif tamper == "expired":  # test hook: correctly signed but 10 minutes old
+                envelope, headers = signed_envelope(self.secret, body, timestamp=int(time.time()) - 600)
             try:
                 r = httpx.post(url, json=envelope, headers=headers, timeout=15)
                 status = f"http_{r.status_code}"
-                if r.status_code < 500:
+                if r.status_code < 300:
                     break
             except httpx.HTTPError as exc:
                 status = f"error_{type(exc).__name__}"
-            time.sleep(2 ** attempt)
+            if attempt < len(delays):
+                time.sleep(delays[attempt])
         self.store.update(jid, callback_status=status)
 
     def recover(self):
