@@ -105,6 +105,7 @@ prevent SSRF.
 - Bad files (empty, binary, missing columns, unreadable dates) are rejected up front with **422** and a human-readable message.
 - Uploads are capped (`MAX_FILE_MB`, default 15). A 10 MB payments export (~78k charges) runs in ~90 s with a 603 MB memory peak.
 - One job at a time per container; job state in SQLite on a volume.
+- Test hooks for the n8n side (`test_delay_seconds`, `test_callback=bad_signature|expired`) only work when `ALLOW_TEST_DELAY=true`; keep it `false` in real use.
 - If the container restarts mid-job, the job is marked failed on start-up and n8n is told (signed), so nothing waits forever.
 
 ## Run it

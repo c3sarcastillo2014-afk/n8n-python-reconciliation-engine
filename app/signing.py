@@ -30,9 +30,9 @@ def verify(secret: str, payload: str, timestamp, signature: str, max_age: int = 
     return hmac.compare_digest(expected, str(signature or ""))
 
 
-def signed_envelope(secret: str, body: dict) -> tuple[dict, dict]:
+def signed_envelope(secret: str, body: dict, timestamp: int | None = None) -> tuple[dict, dict]:
     """Return (json_body, headers) ready to POST."""
     payload = json.dumps(body, separators=(",", ":"), sort_keys=True, default=str)
-    ts, sig = sign(secret, payload)
+    ts, sig = sign(secret, payload, timestamp)
     return ({"payload": payload, "timestamp": ts, "signature": sig},
             {"X-Recon-Timestamp": str(ts), "X-Recon-Signature": sig})

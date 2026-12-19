@@ -80,10 +80,12 @@ class Worker:
         self.test_delay_allowed = test_delay_allowed
         self.pool = ThreadPoolExecutor(max_workers=1, thread_name_prefix="recon")  # one job at a time keeps memory bounded
 
-    def submit(self, jid: str, delay: float = 0.0):
-        self.pool.submit(self._run, jid, delay if self.test_delay_allowed else 0.0)
+    def submit(self, jid: str, delay: float = 0.0, tamper: str = ""):
+        if not self.test_delay_allowed:
+            delay, tamper = 0.0, ""
+        self.pool.submit(self._run, jid, delay, tamper)
 
-    def _run(self, jid: str, delay: float):
+    def _run(self, jid: str, delay: float, tamper: str = ""):
         job = self.store.get(jid)
         d = self.store.job_dir(jid)
         self.store.update(jid, status="running", started_at=now_iso())
@@ -103,7 +105,7 @@ class Worker:
             self.store.update(jid, status="done", finished_at=now_iso(), totals=json.dumps(totals, default=str))
             del res
             gc.collect()
-            self.callback(jid, {"job_id": jid, "status": "done", "totals": totals})
+            self.callback(jid, {"job_id": jid, "status": "done", "totals": totals}, tamper=tamper)
         except BadFileError as exc:
             self._fail(jid, str(exc))
         except Exception as exc:  # noqa: BLE001
@@ -114,12 +116,16 @@ class Worker:
         self.store.update(jid, status="failed", finished_at=now_iso(), error=msg)
         self.callback(jid, {"job_id": jid, "status": "failed", "error": msg})
 
-    def callback(self, jid: str, body: dict):
+    def callback(self, jid: str, body: dict, tamper: str = ""):
         job = self.store.get(jid)
         url = job and job.get("resume_url")
         if not url:
             return
         envelope, headers = signed_envelope(self.secret, body)
+        if tamper == "bad_signature":  # test hook: a forged callback
+            envelope["signature"] = headers["X-Recon-Signature"] = "0" * 64
+        elif tamper == "expired":  # test hook: correctly signed but 10 minutes old
+            envelope, headers = signed_envelope(self.secret, body, timestamp=int(time.time()) - 600)
         status = "not_sent"
         for attempt in range(4):
             try:

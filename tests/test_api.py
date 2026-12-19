@@ -106,3 +106,12 @@ def test_resume_url_host_allowlist(client, month):
 
 def test_report_not_ready_is_409(client):
     assert client.get("/jobs/nope/report", headers={"X-API-Key": "k"}).status_code == 404
+
+
+def test_test_hooks_ignored_when_disabled(client, month):
+    h = {"X-API-Key": "k"}
+    r = client.post("/jobs", headers=h, files=files(month),
+                    data={"resume_url": "http://n8n/w", "idempotency_key": "tamper-off", "test_callback": "bad_signature"})
+    wait_done(client, r.json()["job_id"])
+    _, body, _ = client.calls[-1]
+    assert verify("s", body["payload"], body["timestamp"], body["signature"])

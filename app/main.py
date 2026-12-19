@@ -91,6 +91,7 @@ async def create_job(
     idempotency_header: str = Header(default="", alias="Idempotency-Key"),
     label: str = Form("", description="Free text, e.g. who uploaded the files"),
     test_delay_seconds: float = Form(0.0, description="Only honoured when ALLOW_TEST_DELAY=true"),
+    test_callback: str = Form("", description="Only with ALLOW_TEST_DELAY=true: 'bad_signature' or 'expired' to test the receiver"),
 ):
     key = (idempotency_key or idempotency_header).strip()
     if not key or len(key) > 200 or not re.fullmatch(r"[\w.:\-]+", key):
@@ -112,7 +113,8 @@ async def create_job(
     d.mkdir(parents=True, exist_ok=True)
     for name, data in blobs.items():
         (d / f"{name}.csv").write_bytes(data)
-    worker.submit(job["id"], delay=min(max(test_delay_seconds, 0.0), 3600.0))
+    tamper = test_callback if test_callback in ("bad_signature", "expired") else ""
+    worker.submit(job["id"], delay=min(max(test_delay_seconds, 0.0), 3600.0), tamper=tamper)
     return _public(job) | {"duplicate": False}
 
 
