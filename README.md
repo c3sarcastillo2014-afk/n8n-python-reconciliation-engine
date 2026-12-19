@@ -16,7 +16,7 @@ Python does the heavy lifting n8n is not built for (data cleaning, fuzzy matchin
 ```
 n8n                                              recon-engine (FastAPI, Docker)
 ───                                              ─────────────────────────────
-Form (3 CSV files) ──POST /jobs (API key)──────▶ 202 + job_id at once
+Form (3 CSV files) ──POST /jobs (signed)───────▶ 202 + job_id at once
                                                   │  background worker:
 Wait node (resume on webhook, time limit) ◀──────┘  pandas clean → match → detect → Excel
    │  callback signed HMAC-SHA256(timestamp.body)
@@ -80,12 +80,20 @@ Every text cell is protected against formula injection (`=`, `+`, `-`, `@` are n
 
 | Method | Path | Auth | Purpose |
 |---|---|---|---|
-| POST | `/jobs` | `X-API-Key` | multipart: `orders`, `payments`, `bank` files + `resume_url` + `idempotency_key`. Returns **202** + `job_id`; the same key returns the existing job (**200**, `duplicate: true`) |
-| GET | `/jobs/{id}` | `X-API-Key` | status, totals, error |
-| GET | `/jobs/{id}/report` | `X-API-Key` | the Excel workbook |
+| POST | `/jobs` | signed | multipart: `orders`, `payments`, `bank` files + `resume_url` + `idempotency_key`. Returns **202** + `job_id`; the same key returns the existing job (**200**, `duplicate: true`) |
+| GET | `/jobs/{id}` | signed | status, totals, error |
+| GET | `/jobs/{id}/report` | signed | the Excel workbook |
 | GET | `/health` | none | liveness |
 
 Interactive docs at `/docs` (only reachable through an SSH tunnel; never exposed).
+
+### No API key anywhere
+
+There is no static API key. Every request carries `X-Recon-Timestamp` and
+`X-Recon-Signature = HMAC_SHA256(HMAC_SECRET, f"{timestamp}.req.{METHOD}.{path}")`, valid for
+5 minutes and only for that method and path. n8n never holds the secret: a Postgres function
+(`conciliacion.sign_request`, security definer) returns the signature right before each call. So
+nothing reusable is stored in n8n credentials, expressions or execution logs.
 
 ### Callback signature
 
@@ -111,7 +119,7 @@ prevent SSRF.
 ## Run it
 
 ```bash
-cp .env.example .env        # set API_KEY, HMAC_SECRET, N8N_DOCKER_NETWORK, CALLBACK_ALLOWED_HOSTS
+cp .env.example .env        # set HMAC_SECRET, N8N_DOCKER_NETWORK, CALLBACK_ALLOWED_HOSTS
 docker compose up -d --build
 ```
 

@@ -1,4 +1,10 @@
-"""HMAC-SHA256 signatures for the callback to n8n.
+"""HMAC-SHA256 signatures, both ways.
+
+Requests from n8n: signature = hex(HMAC_SHA256(secret, f"{timestamp}.req.{METHOD}.{path}")),
+sent as X-Recon-Timestamp / X-Recon-Signature. n8n gets it from Postgres
+(conciliacion.sign_request), so no reusable key is stored in n8n or written to its logs.
+
+Callback to n8n:
 
 signature = hex(HMAC_SHA256(secret, f"{timestamp}.{payload}")) where payload is the exact JSON
 string sent in the body field "payload". The receiver rejects bad signatures and timestamps
@@ -36,3 +42,11 @@ def signed_envelope(secret: str, body: dict, timestamp: int | None = None) -> tu
     ts, sig = sign(secret, payload, timestamp)
     return ({"payload": payload, "timestamp": ts, "signature": sig},
             {"X-Recon-Timestamp": str(ts), "X-Recon-Signature": sig})
+
+
+def sign_request(secret: str, method: str, path: str, timestamp: int | None = None) -> tuple[int, str]:
+    return sign(secret, f"req.{method.upper()}.{path}", timestamp)
+
+
+def verify_request(secret: str, method: str, path: str, timestamp, signature: str, max_age: int = 300) -> bool:
+    return verify(secret, f"req.{method.upper()}.{path}", timestamp, signature, max_age=max_age)

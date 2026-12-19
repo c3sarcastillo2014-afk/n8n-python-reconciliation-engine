@@ -2,7 +2,6 @@
 and is called back (signed) on its Wait node's resume URL when the Excel report is ready."""
 from __future__ import annotations
 
-import hmac
 import json
 import logging
 import os
@@ -16,10 +15,10 @@ from fastapi.responses import FileResponse, JSONResponse
 
 from .jobs import JobStore, Worker
 from .loaders import BadFileError, quick_validate
+from .signing import verify_request
 
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))
 
-API_KEY = os.getenv("API_KEY", "")
 HMAC_SECRET = os.getenv("HMAC_SECRET", "")
 DATA_DIR = Path(os.getenv("DATA_DIR", "/data"))
 MAX_FILE_MB = float(os.getenv("MAX_FILE_MB", "15"))
@@ -35,8 +34,8 @@ worker: Worker | None = None
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     global store, worker
-    if not API_KEY or not HMAC_SECRET:
-        raise RuntimeError("API_KEY and HMAC_SECRET must be set")
+    if not HMAC_SECRET:
+        raise RuntimeError("HMAC_SECRET must be set")
     store = JobStore(DATA_DIR)
     worker = Worker(store, HMAC_SECRET, ALLOW_TEST_DELAY)
     worker.recover()
@@ -52,9 +51,17 @@ app = FastAPI(
 )
 
 
-def require_key(x_api_key: str = Header(default="", alias="X-API-Key")):
-    if not API_KEY or not hmac.compare_digest(x_api_key, API_KEY):
-        raise HTTPException(status_code=401, detail="Missing or invalid API key.")
+def require_signature(
+    request: Request,
+    x_recon_timestamp: str = Header(default="", alias="X-Recon-Timestamp"),
+    x_recon_signature: str = Header(default="", alias="X-Recon-Signature"),
+):
+    """Every call is signed and expires in 5 minutes: no static API key travels or gets logged.
+
+    signature = hex(HMAC_SHA256(HMAC_SECRET, f"{timestamp}.req.{METHOD}.{path}"))
+    """
+    if not verify_request(HMAC_SECRET, request.method, request.url.path, x_recon_timestamp, x_recon_signature):
+        raise HTTPException(status_code=401, detail="Missing, invalid or expired request signature.")
 
 
 def _check_resume_url(url: str) -> str:
@@ -81,7 +88,7 @@ def health():
     return {"status": "ok"}
 
 
-@app.post("/jobs", status_code=202, dependencies=[Depends(require_key)], tags=["jobs"])
+@app.post("/jobs", status_code=202, dependencies=[Depends(require_signature)], tags=["jobs"])
 async def create_job(
     orders: UploadFile = File(..., description="Orders export (Shopify-style CSV)"),
     payments: UploadFile = File(..., description="Card processor balance export (Stripe-style CSV)"),
@@ -124,7 +131,7 @@ def _public(job: dict) -> dict:
             "totals": json.loads(job["totals"]) if job.get("totals") else None}
 
 
-@app.get("/jobs/{job_id}", dependencies=[Depends(require_key)], tags=["jobs"])
+@app.get("/jobs/{job_id}", dependencies=[Depends(require_signature)], tags=["jobs"])
 def get_job(job_id: str):
     job = store.get(job_id)
     if not job:
@@ -132,7 +139,7 @@ def get_job(job_id: str):
     return _public(job)
 
 
-@app.get("/jobs/{job_id}/report", dependencies=[Depends(require_key)], tags=["jobs"])
+@app.get("/jobs/{job_id}/report", dependencies=[Depends(require_signature)], tags=["jobs"])
 def get_report(job_id: str):
     job = store.get(job_id)
     if not job:
