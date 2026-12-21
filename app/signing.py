@@ -2,7 +2,7 @@
 
 Requests from n8n: signature = hex(HMAC_SHA256(secret, f"{timestamp}.req.{METHOD}.{path}")),
 sent as X-Recon-Timestamp / X-Recon-Signature. n8n gets it from Postgres
-(conciliacion.sign_request), so no reusable key is stored in n8n or written to its logs.
+(reconciliation.sign_request), so no reusable key is stored in n8n or written to its logs.
 
 Callback to n8n:
 

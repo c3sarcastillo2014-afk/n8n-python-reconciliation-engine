@@ -24,7 +24,7 @@ Wait node (resume on webhook, time limit) ◀──────┘  pandas clean
    ├─ GET /jobs/{id}/report (Excel)
    ├─ LLM writes the summary from the totals JSON (it never does arithmetic)
    ├─ email to the accountant with the workbook attached
-   └─ job history in Postgres (schema `conciliacion`)
+   └─ job history in Postgres (schema `reconciliation`)
 Failure lane: service down (retries + alert), timeout, bad file (clear message to uploader),
 invalid / expired signature.
 ```
@@ -92,7 +92,7 @@ Interactive docs at `/docs` (only reachable through an SSH tunnel; never exposed
 There is no static API key. Every request carries `X-Recon-Timestamp` and
 `X-Recon-Signature = HMAC_SHA256(HMAC_SECRET, f"{timestamp}.req.{METHOD}.{path}")`, valid for
 5 minutes and only for that method and path. n8n never holds the secret: a Postgres function
-(`conciliacion.sign_request`, security definer) returns the signature right before each call. So
+(`reconciliation.sign_request`, security definer) returns the signature right before each call. So
 nothing reusable is stored in n8n credentials, expressions or execution logs.
 
 ### Callback signature
